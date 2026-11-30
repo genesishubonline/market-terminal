@@ -1,99 +1,96 @@
 {
-  "date": "2026-10-04",
-  "headline": "日経平均先物、夜間取引で1110円高の6万9760円 7万円台に迫る",
-  "headline_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94SnFiQzJ0LU5YTU1KcV83dGVybTRhOFB6Ync3QjRwX245MUFTOTVYUFRtRGE5MjJEZTZUblN2dllWcEFXYjFKUUxQd1ZoMGY0MnRycDhfQ3RXXzVUZGNMU3l5UHAzMkVHVXktbA?oc=5",
+  "date": "2026-11-30",
+  "headline": "日経平均、終値6万円台を回復 AI半導体買いで3日続伸",
+  "headline_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HUjNIM2RILTRDZURyREg2TWh5cmdGQXZnS0hja25DUHJkMl85NkR2eXNtT1QyN1R4RkFRZm9JcUhaVU1UT2N0X2hpel92NkwyMDFCLWVBcndtQXlLWld6YUQtRlZ2QXo0WU83Yg?oc=5",
   "headline_source": "日本経済新聞",
-  "lead": "米雇用統計の下振れで利下げ観測が強まり、週明けの東京市場は7万円回復と過熱感の綱引きが焦点となる。",
+  "lead": "AI半導体の押し目買いで日経平均は2.26%高の6万40円まで戻したが、日銀の12月利上げ観測が上値を抑えている。",
   "chart": {
     "series": [
       "N225"
     ],
-    "title": "日経平均 7日間と米雇用統計",
-    "note": "2日の647円安を夜間先物が1110円高で埋め戻し、7万円が視野",
+    "title": "日経平均 7日間",
+    "note": "安値5万6545円から6万円台へV字回復、7日では+0.7%",
     "mark": {
-      "t": "2026-10-02T12:30:00Z",
-      "label": "米雇用統計"
+      "t": "2026-11-30T06:00:00Z",
+      "label": "6万円回復"
     }
   },
   "points": [
     {
-      "title": "Soft US payrolls, VIX sinks",
-      "detail": "Hiring slowed sharply in September and wage growth cooled; the VIX fell 6.6% to 15.3 as stocks and bitcoin rallied on rate-cut hopes.",
-      "url": "https://www.bbc.co.uk/news/articles/cm2d6gg0642yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business"
+      "title": "US futures up ahead of jobs, Huang",
+      "detail": "S&P 500 closed Friday up 1.41% at 7,284 but is still down 0.7% on the week as Nvidia's CEO heads to Congress and payrolls loom.",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TaWRVZk5iU2I1TllfNGh2Y2lXeS1NZ3lVaHp4MDNJUWNEejgyRUJ5dTc2c05GdWRGclZGb3F5c0JwVG5XRVh2WnhVVHBna3ZINXpmQV82ZjdYa0d0RHZieUZTQVc5S3lWRUczYTdPNV9vY2Mta00wcmx3?oc=5",
+      "source": "Barron's"
     },
     {
-      "title": "Bond sell-off defies weak jobs",
-      "detail": "The US 10-year yield holds 5.28%, up 3.5% on the week, as rising gilt and French yields spread stress across global bond markets.",
-      "url": "https://www.ft.com/content/f212d7b9-95e0-4aa0-84bf-4df7b43bc80a?syn-25a6b1a6=1",
-      "source": "FT Markets"
+      "title": "Bitcoin ETFs post record outflow month",
+      "detail": "Spot bitcoin ETFs bled $5.5 billion in November and BTC sits at $59,354, down 3.19% over seven days while stocks rebounded.",
+      "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+      "source": "Decrypt"
     },
     {
-      "title": "Bitcoin stalls under $85,000 again",
-      "detail": "BTC cleared an $85,000 sell wall on the jobs print but trades at $84,727, below its 7-day high of $86,642 and up just 0.5% on the week.",
-      "url": "https://www.theblock.co/news/markets/2026-10-02-bitcoin-nears-highest-level-january-85000-sell-wall-clears-us-jobs-data-disappoints-417570",
-      "source": "The Block"
+      "title": "植田総裁、12月利上げに含み",
+      "detail": "名古屋講演で「次回会合含め適切に判断」と述べ、ドル円は159.61円と高止まりのまま利上げ観測が円を下支えしている。",
+      "url": "https://www.boj.or.jp/about/press/koen_2026/ko261130a.htm",
+      "source": "日銀 新着"
     }
   ],
   "knowledge": {
-    "title_en": "Night Session Futures: How Tokyo Prices Overnight News",
-    "body_en": "The Osaka Exchange trades Nikkei 225 futures in a night session from 16:30 to 06:00 JST, covering the entire US cash day. With the cash index closed, the futures are the only live Tokyo price, absorbing US data, Wall Street moves and the yen in real time.\n\nThe night close against the previous cash close is the market's implied opening gap. A large premium like Friday's signals a gap-up open, but the gap is often partly filled: arbitrage programs sell futures and buy cash at the open, and the premium also embeds dividend and funding costs, so it is a direction signal, not a point forecast.",
-    "why_en": "Friday's night session closed about 1,570 points above the cash index, pricing a strong Monday open after soft US payrolls.",
+    "title_en": "Put Skew: Reading Fear in the Options Market",
+    "body_en": "Options skew is the gap between implied volatility on puts and on calls at the same distance from the current price. When traders rush to buy downside protection, put volatility rises relative to calls and the skew steepens. Skew is a cleaner fear gauge than price, because it shows what people pay to be protected rather than what they hope.\n\nThe VIX measures the overall level of S&P 500 implied volatility, while skew measures its tilt. The two can diverge: the VIX can fall as a selloff fades while skew stays steep, meaning the crowd has calmed but is still paying up for insurance. Crypto options show the same pattern around month-end expiries.",
+    "why_en": "The VIX has dropped 18% in a week as stocks recovered, yet bitcoin options traders are reported to be leaning into puts, a sign hedging demand has rotated rather than vanished.",
     "facts": [
       {
-        "label": "Night session (JST)",
-        "value": "16:30–06:00"
+        "label": "VIX now",
+        "value": "23.63"
       },
       {
-        "label": "Night futures close",
-        "value": "69,760"
+        "label": "VIX 7d high",
+        "value": "39.53"
       },
       {
-        "label": "Cash index last",
-        "value": "68,190"
+        "label": "BTC 7d change",
+        "value": "-3.19%"
       },
       {
-        "label": "Implied gap",
-        "value": "+1,570"
+        "label": "BTC ETF Nov outflow",
+        "value": "$5.5B"
       }
     ],
     "sources": [
       {
-        "title": "日経平均先物、大取の夜間取引で上昇 1110円高の6万9760円",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94SnFiQzJ0LU5YTU1KcV83dGVybTRhOFB6Ync3QjRwX245MUFTOTVYUFRtRGE5MjJEZTZUblN2dllWcEFXYjFKUUxQd1ZoMGY0MnRycDhfQ3RXXzVUZGNMU3l5UHAzMkVHVXktbA?oc=5"
-      },
-      {
-        "title": "（まとめ）利益確定の売りが優勢となった日経平均は647円安の68,309円で反落　今晩は米雇用統計の発表",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00UjhQMGd2OTFFXzdaaHh1ZV85a1BwOTdEVGdkQ2FvMy15ZGk1WjZVbXFOaF9WTXA1U2ZuaUFHWkdCWWxHb2xWQkR5bXE1eXZsMC1TOdIBV0FVX3lxTE1FdFpNS1IzbE44SFhDR29hOGR1alVYaEhBNGZWZWgyYkFKSGJfQzNRMDJGVzJRZjdWb3BSak5SNUZRUWpOVE1nZk5KX1VfOVBKbURMekFZaw?oc=5"
+        "title": "Bitcoin set for November drop as stocks rebound, options traders turn to puts",
+        "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts"
       }
     ],
     "chart": {
       "series": [
-        "N225"
+        "BTC",
+        "VIX"
       ],
-      "title": "Nikkei 225 cash, 7 days",
-      "note": "Night futures 69,760 vs cash 68,190: ~1,570pt implied gap"
+      "title": "BTC vs VIX, 7 days",
+      "note": "Equity fear faded faster than bitcoin recovered"
     }
   },
   "reading": [
     {
-      "title": "Tokyo inflation hits 2.7% in September as some subsidies come to an end",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYTYyM21lOEZtNUdZUkxZeDVuSDFFZjNscVlzMUxoT19iNnl4TTVCRnNSRkJKcWpaMXRFdDlMNXVpYndJUi1fbDJUTUtxWllsVm5LVHpuM0t6ZDV5MDVvWXF3bzFDVmZwQlFzTUdfckpEVWFxWDdZMHE5NlVtdWhnVFhSN19ONHkzRnlN?oc=5",
-      "source": "The Japan Times",
-      "why": "Sticky Tokyo CPI keeps BOJ hike path and JGB yields in play"
+      "title": "Whatever happened to the Japan repatriation trade?",
+      "url": "https://www.ft.com/content/1f7983b8-ed66-4c70-b7d6-4a8d521ebffc?syn-25a6b1a6=1",
+      "source": "FT Markets",
+      "why": "Why rate hikes have not brought the yen home"
     },
     {
-      "title": "SEC Proposal Would Address How Investment Advisers and Funds Can Custody Crypto Assets Under the Federal Securities Laws",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-100-sec-proposal-would-address-how-investment-advisers-funds-can-custody-crypto-assets-under-federal",
-      "source": "SEC Press Releases",
-      "why": "Primary source on the custody rule reshaping institutional crypto access"
+      "title": "AI Debt Boom Has Upended Credit’s Playbook for Market Stress",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/ai-debt-boom-has-upended-credit-s-playbook-for-market-stress",
+      "source": "Bloomberg Technology",
+      "why": "How AI borrowing changes the next credit selloff"
     },
     {
-      "title": "Community banks sue OCC over trust bank charters of crypto firms",
-      "url": "https://cointelegraph.com/news/community-banks-sue-occ-over-trust-bank-charters-of-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "why": "Legal fight over crypto bank charters after CLARITY stalled"
+      "title": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
+      "url": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
+      "source": "CoinDesk",
+      "why": "The week's catalysts for bitcoin in one page"
     }
   ],
-  "generated_at": "2026-10-03T22:25:39+00:00"
+  "generated_at": "2026-11-30T12:01:16+00:00"
 }
