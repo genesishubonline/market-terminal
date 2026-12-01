@@ -1,96 +1,96 @@
 {
-  "date": "2026-11-30",
-  "headline": "日経平均、終値6万円台を回復 AI半導体買いで3日続伸",
-  "headline_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HUjNIM2RILTRDZURyREg2TWh5cmdGQXZnS0hja25DUHJkMl85NkR2eXNtT1QyN1R4RkFRZm9JcUhaVU1UT2N0X2hpel92NkwyMDFCLWVBcndtQXlLWld6YUQtRlZ2QXo0WU83Yg?oc=5",
-  "headline_source": "日本経済新聞",
-  "lead": "AI半導体の押し目買いで日経平均は2.26%高の6万40円まで戻したが、日銀の12月利上げ観測が上値を抑えている。",
+  "date": "2026-12-01",
+  "headline": "BTC reclaims $61K after worst month since 2022; ETF outflows day 9",
+  "headline_url": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
+  "headline_source": "CoinDesk Policy",
+  "lead": "A 3% bounce after November's $6.2B of spot ETF outflows tests whether sellers are exhausted or only pausing.",
   "chart": {
     "series": [
-      "N225"
+      "BTC"
     ],
-    "title": "日経平均 7日間",
-    "note": "安値5万6545円から6万円台へV字回復、7日では+0.7%",
-    "mark": {
-      "t": "2026-11-30T06:00:00Z",
-      "label": "6万円回復"
-    }
+    "title": "BTC 7d: bounce off the $58K low",
+    "note": "Back above $61K but still under the 7d high of $61.6K"
   },
   "points": [
     {
-      "title": "US futures up ahead of jobs, Huang",
-      "detail": "S&P 500 closed Friday up 1.41% at 7,284 but is still down 0.7% on the week as Nvidia's CEO heads to Congress and payrolls loom.",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TaWRVZk5iU2I1TllfNGh2Y2lXeS1NZ3lVaHp4MDNJUWNEejgyRUJ5dTc2c05GdWRGclZGb3F5c0JwVG5XRVh2WnhVVHBna3ZINXpmQV82ZjdYa0d0RHZieUZTQVc5S3lWRUczYTdPNV9vY2Mta00wcmx3?oc=5",
-      "source": "Barron's"
+      "title": "日経平均4日続伸、6万円台を維持",
+      "detail": "終値は285円高の60,355円、7日間で5.8%上昇。配当再投資と先物買いが押し上げ、AI関連株は売買交錯。ドル円は159.8円で小動き。",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XUzZ1aHJMU3U5Q3BIcUE0ajhmRnZfOC1CaHZoaTdfZk1mbWU4TV9zREFGS09adU1RSWRCZ3BjTTUwTUVWbUFWWWx3dUljNU13eWdVcF9lZ1ZRcTA1SDl0ZS1Kd3phbGE4NnE2ZQ?oc=5",
+      "source": "日本経済新聞"
     },
     {
-      "title": "Bitcoin ETFs post record outflow month",
-      "detail": "Spot bitcoin ETFs bled $5.5 billion in November and BTC sits at $59,354, down 3.19% over seven days while stocks rebounded.",
-      "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
-      "source": "Decrypt"
+      "title": "Nvidia stake report lifts Nasdaq",
+      "detail": "Nasdaq rose 1.38% and VIX fell to 20.36 on a report the US may take a Nvidia stake, a day before Huang testifies under oath.",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates",
+      "source": "Bloomberg Markets"
     },
     {
-      "title": "植田総裁、12月利上げに含み",
-      "detail": "名古屋講演で「次回会合含め適切に判断」と述べ、ドル円は159.61円と高止まりのまま利上げ観測が円を下支えしている。",
-      "url": "https://www.boj.or.jp/about/press/koen_2026/ko261130a.htm",
-      "source": "日銀 新着"
+      "title": "Anthropic encryption scare proves theoretical",
+      "detail": "The result targets lattice math, not the elliptic curves Bitcoin and Ethereum use; ETH rose 3.28% and SOL 3.74% as the scare faded.",
+      "url": "https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1",
+      "source": "FT Technology"
     }
   ],
   "knowledge": {
-    "title_en": "Put Skew: Reading Fear in the Options Market",
-    "body_en": "Options skew is the gap between implied volatility on puts and on calls at the same distance from the current price. When traders rush to buy downside protection, put volatility rises relative to calls and the skew steepens. Skew is a cleaner fear gauge than price, because it shows what people pay to be protected rather than what they hope.\n\nThe VIX measures the overall level of S&P 500 implied volatility, while skew measures its tilt. The two can diverge: the VIX can fall as a selloff fades while skew stays steep, meaning the crowd has calmed but is still paying up for insurance. Crypto options show the same pattern around month-end expiries.",
-    "why_en": "The VIX has dropped 18% in a week as stocks recovered, yet bitcoin options traders are reported to be leaning into puts, a sign hedging demand has rotated rather than vanished.",
+    "title_en": "Lattices vs Elliptic Curves: Which Math Secures Bitcoin",
+    "body_en": "Public-key crypto relies on math problems that are easy one way and hard to reverse. Bitcoin and Ethereum sign transactions with ECDSA and Schnorr on the secp256k1 elliptic curve; the hard problem is the discrete logarithm. Lattice schemes rest on a different problem, finding short vectors in a high-dimensional grid, and are the basis of the post-quantum standards NIST finalized in 2024.\n\nSo a theoretical attack on lattice math does not touch Bitcoin keys. It matters because lattices were meant to be the escape route once quantum computers can run Shor's algorithm against elliptic curves. If that route weakens, the migration plan, not current coins, is what gets harder.",
+    "why_en": "Crypto sold off on the Anthropic headline and bounced once researchers noted the attack does not reach Bitcoin's curve.",
     "facts": [
       {
-        "label": "VIX now",
-        "value": "23.63"
+        "label": "BTC signature curve",
+        "value": "secp256k1"
       },
       {
-        "label": "VIX 7d high",
-        "value": "39.53"
+        "label": "NIST PQC standards",
+        "value": "Aug 2024"
       },
       {
-        "label": "BTC 7d change",
-        "value": "-3.19%"
+        "label": "BTC 24h",
+        "value": "+3.15%"
       },
       {
-        "label": "BTC ETF Nov outflow",
-        "value": "$5.5B"
+        "label": "ETH 24h",
+        "value": "+3.28%"
       }
     ],
     "sources": [
       {
-        "title": "Bitcoin set for November drop as stocks rebound, options traders turn to puts",
-        "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts"
+        "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+        "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
+      },
+      {
+        "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
+        "url": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures"
       }
     ],
     "chart": {
       "series": [
         "BTC",
-        "VIX"
+        "ETH"
       ],
-      "title": "BTC vs VIX, 7 days",
-      "note": "Equity fear faded faster than bitcoin recovered"
+      "title": "BTC vs ETH through the encryption scare",
+      "note": "Both dipped then recovered together; no chain-specific damage"
     }
   },
   "reading": [
     {
-      "title": "Whatever happened to the Japan repatriation trade?",
-      "url": "https://www.ft.com/content/1f7983b8-ed66-4c70-b7d6-4a8d521ebffc?syn-25a6b1a6=1",
-      "source": "FT Markets",
-      "why": "Why rate hikes have not brought the yen home"
+      "title": "How a Single Line in an Anthropic Blog Post Sparked a 12% Rally—and a Software Downturn",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVBRNkVWZUxTOVhsdDN2WkV2QXZydnB2NkoyNEoxNTh0TXY1c1FDSzlPWEczQWV0dFZ3OUh3MVYyd0FjVFMtVERSTnVVMFNIeUtkbTFLc2dmbk5rOVdMLWlfaFNQS0N5Z0VqMW01cDNWcExQQzN2WjhXQng2UEx5LVFWNXJObGU2TXdR?oc=5",
+      "source": "Barron's",
+      "why": "How one AI note repriced software stocks"
     },
     {
-      "title": "AI Debt Boom Has Upended Credit’s Playbook for Market Stress",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/ai-debt-boom-has-upended-credit-s-playbook-for-market-stress",
-      "source": "Bloomberg Technology",
-      "why": "How AI borrowing changes the next credit selloff"
+      "title": "OpenAI Walls Off Cryptography Research as Breakthroughs Near",
+      "url": "https://www.theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math",
+      "source": "The Information",
+      "why": "Labs now treat crypto math as hazardous"
     },
     {
-      "title": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
-      "url": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
-      "source": "CoinDesk",
-      "why": "The week's catalysts for bitcoin in one page"
+      "title": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows",
+      "url": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
+      "source": "The Block",
+      "why": "The outflow number behind BTC's bad month"
     }
   ],
-  "generated_at": "2026-11-30T12:01:16+00:00"
+  "generated_at": "2026-12-01T12:01:57+00:00"
 }
