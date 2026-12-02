@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-01",
-  "headline": "BTC reclaims $61K after worst month since 2022; ETF outflows day 9",
-  "headline_url": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
-  "headline_source": "CoinDesk Policy",
-  "lead": "A 3% bounce after November's $6.2B of spot ETF outflows tests whether sellers are exhausted or only pausing.",
+  "date": "2026-12-02",
+  "headline": "Warren Buffett, the Oracle of Omaha, dies at 96",
+  "headline_url": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
+  "headline_source": "FT Markets",
+  "lead": "The market loses its most famous value anchor just as the S&P sits near a 7-day high and 10-year yields top 5%.",
   "chart": {
     "series": [
-      "BTC"
+      "SPX"
     ],
-    "title": "BTC 7d: bounce off the $58K low",
-    "note": "Back above $61K but still under the 7d high of $61.6K"
+    "title": "S&P 500, last 7 days",
+    "note": "Index at a 7-day high as the news lands after the close",
+    "mark": {
+      "t": "2026-12-01T23:12:00Z",
+      "label": "Buffett dies"
+    }
   },
   "points": [
     {
-      "title": "日経平均4日続伸、6万円台を維持",
-      "detail": "終値は285円高の60,355円、7日間で5.8%上昇。配当再投資と先物買いが押し上げ、AI関連株は売買交錯。ドル円は159.8円で小動き。",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XUzZ1aHJMU3U5Q3BIcUE0ajhmRnZfOC1CaHZoaTdfZk1mbWU4TV9zREFGS09adU1RSWRCZ3BjTTUwTUVWbUFWWWx3dUljNU13eWdVcF9lZ1ZRcTA1SDl0ZS1Kd3phbGE4NnE2ZQ?oc=5",
+      "title": "Huang admits chips reached China",
+      "detail": "Huang reversed earlier denials before Congress; futures fell after a session where the Nasdaq closed up 1.3% at 24,798, capping a 5.8% weekly run.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china",
+      "source": "Bloomberg Technology"
+    },
+    {
+      "title": "円、4カ月ぶり161円台に下落",
+      "detail": "米利上げ観測でドル買いが進み、ドル円は161.42円と週間で1.6%の円安。日銀12月利上げ観測があっても円の先高観は薄らいでいる。",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFeDJwenpmTUQtRGFLVjZpQ25iRzE0dVhYN3VwdUdEX1NJTldhRFNZdllGTVVXYVZ4QUtnT2RuamttODE4WUpRVjB4MHJmS3J3d094cFgxR1RaRkFyYmVvZnNmSnd1RVotQmpmbw?oc=5",
       "source": "日本経済新聞"
     },
     {
-      "title": "Nvidia stake report lifts Nasdaq",
-      "detail": "Nasdaq rose 1.38% and VIX fell to 20.36 on a report the US may take a Nvidia stake, a day before Huang testifies under oath.",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates",
-      "source": "Bloomberg Markets"
-    },
-    {
-      "title": "Anthropic encryption scare proves theoretical",
-      "detail": "The result targets lattice math, not the elliptic curves Bitcoin and Ethereum use; ETH rose 3.28% and SOL 3.74% as the scare faded.",
-      "url": "https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1",
-      "source": "FT Technology"
+      "title": "Bitcoin ETF outflows hit 10 days",
+      "detail": "BTC slipped 1.9% to $60,001 as spot ETFs logged a 10th straight day of outflows after a record $6.2 billion November exodus.",
+      "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
+      "source": "CoinDesk Policy"
     }
   ],
   "knowledge": {
-    "title_en": "Lattices vs Elliptic Curves: Which Math Secures Bitcoin",
-    "body_en": "Public-key crypto relies on math problems that are easy one way and hard to reverse. Bitcoin and Ethereum sign transactions with ECDSA and Schnorr on the secp256k1 elliptic curve; the hard problem is the discrete logarithm. Lattice schemes rest on a different problem, finding short vectors in a high-dimensional grid, and are the basis of the post-quantum standards NIST finalized in 2024.\n\nSo a theoretical attack on lattice math does not touch Bitcoin keys. It matters because lattices were meant to be the escape route once quantum computers can run Shor's algorithm against elliptic curves. If that route weakens, the migration plan, not current coins, is what gets harder.",
-    "why_en": "Crypto sold off on the Anthropic headline and bounced once researchers noted the attack does not reach Bitcoin's curve.",
+    "title_en": "The Buffett Indicator: Market Cap to GDP",
+    "body_en": "The Buffett Indicator divides a country's total stock market capitalization by its GDP. Buffett described it in a 2001 Fortune essay as probably the best single gauge of where valuations stand: above 100% is rich, and far above suggests a market pricing more than the economy can deliver.\n\nIts weakness is that it ignores interest rates, which Buffett himself called the gravity on asset prices. A 5% Treasury yield makes a high ratio harder to justify than a 2% yield did. It also drifts upward structurally as more profit comes from abroad and from intangible-heavy firms, so compare it against its own history, not a fixed line.",
+    "why_en": "Buffett's death lands with the S&P near a 7-day high and the 10-year above 5%, exactly the mix his own gauge warns about.",
     "facts": [
       {
-        "label": "BTC signature curve",
-        "value": "secp256k1"
+        "label": "Fortune essay",
+        "value": "2001"
       },
       {
-        "label": "NIST PQC standards",
-        "value": "Aug 2024"
+        "label": "Buffett danger zone",
+        "value": "~200% GDP"
       },
       {
-        "label": "BTC 24h",
-        "value": "+3.15%"
+        "label": "US 10Y yield",
+        "value": "5.05%"
       },
       {
-        "label": "ETH 24h",
-        "value": "+3.28%"
+        "label": "S&P 500 last",
+        "value": "7,405"
       }
     ],
     "sources": [
       {
-        "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
-        "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
-      },
-      {
-        "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
-        "url": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures"
+        "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+        "url": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss"
       }
     ],
     "chart": {
       "series": [
-        "BTC",
-        "ETH"
+        "SPX",
+        "US10Y"
       ],
-      "title": "BTC vs ETH through the encryption scare",
-      "note": "Both dipped then recovered together; no chain-specific damage"
+      "title": "S&P 500 vs 10Y yield, rebased",
+      "note": "Both rising: 5% yields have not yet weighed on stocks"
     }
   },
   "reading": [
     {
-      "title": "How a Single Line in an Anthropic Blog Post Sparked a 12% Rally—and a Software Downturn",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVBRNkVWZUxTOVhsdDN2WkV2QXZydnB2NkoyNEoxNTh0TXY1c1FDSzlPWEczQWV0dFZ3OUh3MVYyd0FjVFMtVERSTnVVMFNIeUtkbTFLc2dmbk5rOVdMLWlfaFNQS0N5Z0VqMW01cDNWcExQQzN2WjhXQng2UEx5LVFWNXJObGU2TXdR?oc=5",
-      "source": "Barron's",
-      "why": "How one AI note repriced software stocks"
+      "title": "Why Warren Buffett’s death is a pivotal moment for a stock market caught between ‘gambling’ and artificial intelligence",
+      "url": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "why": "Value investing versus the AI trade, framed by today's news"
     },
     {
-      "title": "OpenAI Walls Off Cryptography Research as Breakthroughs Near",
-      "url": "https://www.theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math",
-      "source": "The Information",
-      "why": "Labs now treat crypto math as hazardous"
+      "title": "EXCLUSIVE: Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeG10Z2lrM0hYR25tU2dLMW1FaEhxSHljR2llellXMDJYc25MTDRLVWhSMmttdERqX3hHTlFGaTZ2VXA1b0Q5Z2FkSFVDTnVvSlp4VlZ2Vnc5dFFza1dSb1hZYzZFWjJsUUtPZFVvU3ZUQ1d3anh4RDhLMFl1akVZOHVpZ1ZMLVdsdzhvakxPeHdEZjNVSzNaWWpkel8wQ0lHTFc1NV9uRVlibUg1RVhoZnZ5SEFuRHJnUmtyaHc5N0EwSWVlWlU4TFdla3NZTHotOFNB?oc=5",
+      "source": "Reuters",
+      "why": "The demand side of the Nvidia China story"
     },
     {
-      "title": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows",
-      "url": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
-      "source": "The Block",
-      "why": "The outflow number behind BTC's bad month"
+      "title": "BOJ officials said to see high chance of December hike",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbEJ4TjM4alhsVnUyaU9kYzUzVkN5TExzX3J6YmhNQktsc0pOVDFReVdVeDFVWk5JaU1jWHlWUXUtWnNnMDlSYjZWMjFvWnl3R2RlZDg2N0xHOVhDLWw5ZVVKX2FDTHJXUnNBb1h0WDlpTVphb0ZSSmxfY1l3Q1I4Nk9VcHpNdjZUaGNFcTl3?oc=5",
+      "source": "The Japan Times",
+      "why": "Why a hike is not stopping the yen slide"
     }
   ],
-  "generated_at": "2026-12-01T12:01:57+00:00"
+  "generated_at": "2026-12-02T12:01:47+00:00"
 }
