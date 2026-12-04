@@ -1,67 +1,71 @@
 {
-  "date": "2026-12-03",
-  "headline": "Bitcoin falls 12% to $52,500 as US quantum warning hits crypto",
-  "headline_url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
-  "headline_source": "CoinDesk Policy",
-  "lead": "A US push for quantum-resistant encryption became a crypto selloff: BTC, ETH and SOL fell 9-12% in a day while gold and Asian stocks rose.",
+  "date": "2026-12-04",
+  "headline": "OpenAI revenue miss report triggers a global AI stock selloff",
+  "headline_url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says",
+  "headline_source": "Bloomberg Technology",
+  "lead": "A report that OpenAI trails its revenue targets hit chip-heavy Asia hardest: KOSPI fell 5.15% and the Nikkei 2.65%, with Wall Street set to open lower.",
   "chart": {
     "series": [
-      "BTC",
-      "GOLD"
+      "KOSPI",
+      "N225"
     ],
-    "title": "Bitcoin vs gold, 7 days",
-    "note": "BTC -13.5%, gold +6.9%: crypto sold, gold bid"
+    "title": "KOSPI vs Nikkei 225, 7 days",
+    "note": "Both still up on the week; KOSPI gave back the most",
+    "mark": {
+      "t": "2026-12-04T04:00:00Z",
+      "label": "OpenAI report"
+    }
   },
   "points": [
     {
-      "title": "日経平均6日続伸、6万1000円台回復",
-      "detail": "日経平均は1.64%高の61,629円、TOPIXも1.72%高。AI・半導体株への見直し買いが米ハイテク安を打ち消した。",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1b1Y4QXRJdVFMUW1GNlhkTl9JTzg3c28zdEtqbnh6WlVZVVBsVF9qQzdMbmNmanhCd2t0TVlqRzBiVE5DMXYybi1DX3BMYXV2Z1RuTGdaUWtRVU51Qnpnb2dJUldEQ1czS0M5bQ?oc=5",
-      "source": "日本経済新聞"
+      "title": "円は161円台、財務相会談でも止まらず",
+      "detail": "ドル円は161.04円と7日間で1.31%の円安が進み、日米財務相会談も円買いの材料にはならなかった。",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261204de86518",
+      "source": "NHK 経済"
     },
     {
-      "title": "円は160円台、日銀12月利上げ観測",
-      "detail": "ドル円は160.40円と7日間で0.73%の円安。日銀内で12月利上げの可能性が高いとの見方が伝わり、次回会合が焦点となる。",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbEJ4TjM4alhsVnUyaU9kYzUzVkN5TExzX3J6YmhNQktsc0pOVDFReVdVeDFVWk5JaU1jWHlWUXUtWnNnMDlSYjZWMjFvWnl3R2RlZDg2N0xHOVhDLWw5ZVVKX2FDTHJXUnNBb1h0WDlpTVphb0ZSSmxfY1l3Q1I4Nk9VcHpNdjZUaGNFcTl3?oc=5",
-      "source": "The Japan Times"
+      "title": "Bitcoin tests $50,000 as ETFs bleed",
+      "detail": "BTC sits at $51,280, down 14.39% in 7 days, as spot ETFs shed $716 million on fears that AI could break encryption; ETH and SOL bounced about 5%.",
+      "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
+      "source": "The Block"
     },
     {
-      "title": "Bitcoin rout spills into US risk",
-      "detail": "The S&P 500 closed flat at 7,402.5 and the Nasdaq fell 0.44%, while VIX jumped 12.7% to 20.72 with the 10-year yield at 5.08%.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/-stock-market-today-dow-s-p-live-updates",
-      "source": "Bloomberg Markets"
+      "title": "Jobs report lands with yields at 5%",
+      "detail": "November payrolls arrive with the US 10Y at 5.076% and VIX up 8.99% to 20.12; a strong print would firm expectations of further Fed hikes.",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORGdsdkdKQWI2bWdMQ0xOVHE2blBMdXdmR1N4Ry10RExINTFNMnFELXJRbklzc1dwX1JNazdUd2NhVjhWYjlVa21jX0JROUxJMC1ZMVNnN0VCeUhodW5XOWN5YUJacTU4QXVCbzdDS002bXJTT1lPWlBiejE0aTJmNUVDOVVoU1B1RHFVTUxmMXZaczFqTjNsOC1iRzFRU3BzZnE4NVBhVTNiUk1ia2JSa2tn?oc=5",
+      "source": "Reuters"
     }
   ],
   "knowledge": {
-    "title_en": "Exposed Public Keys: Why Old Bitcoin Is the Quantum Risk",
-    "body_en": "A Bitcoin address is normally a hash of a public key; the key itself is revealed only when coins are spent. But the earliest coins, including 2009 mining rewards of 50 BTC per block, were paid straight to raw public keys (pay-to-public-key), which stay visible on the chain forever.\n\nA machine able to break elliptic-curve signatures would derive private keys from public ones, so exposed-key coins are first at risk, while hashed, never-reused addresses have an extra layer. That is why old wallets moving draws attention: owners may be migrating, and markets read it as a risk signal.",
-    "why_en": "Wallets dormant for about 17 years moved 50 BTC each as encryption warnings pushed BTC down 12.5% in a day.",
+    "title_en": "Realized Loss: How On-Chain Data Measures Capitulation",
+    "body_en": "Every bitcoin carries the price at which it last moved on-chain. When a coin moves again at a lower price, the gap is a realized loss. Summing that across all coins spent in a day shows how much pain holders actually locked in, which price alone cannot tell you.\n\nA record spike is called capitulation: holders giving up rather than waiting. Such days often cluster near local lows because forced sellers get exhausted, but they are not a timing signal. Transfers between a holder's own wallets, such as moving coins to safer addresses, can also inflate the figure.",
+    "why_en": "Bitcoin holders just booked their largest realized losses on record as the price tested $50,000, while early miners moving coins to new addresses may be padding the number.",
     "facts": [
       {
-        "label": "2009 block reward",
-        "value": "50 BTC"
+        "label": "BTC 7d change",
+        "value": "-14.39%"
       },
       {
-        "label": "Wallet dormancy",
-        "value": "~17 years"
+        "label": "BTC 7d high",
+        "value": "$61,154"
       },
       {
-        "label": "BTC 24h change",
-        "value": "-12.46%"
+        "label": "BTC 7d low",
+        "value": "$50,413"
       },
       {
-        "label": "Signature scheme",
-        "value": "ECDSA"
+        "label": "Spot ETF outflow",
+        "value": "$716M"
       }
     ],
     "sources": [
       {
-        "title": "Four wallets dormant for 17 years move 50 BTC each after NSA quantum alert",
-        "url": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years"
+        "title": "Bitcoin investors just realized their biggest losses ever and Friday's jobs report could make things worse",
+        "url": "https://cryptoslate.com/bitcoin-investors-just-realized-their-biggest-losses-ever-and-fridays-jobs-report-could-make-things-worse/"
       },
       {
-        "title": "Bitcoin OG miner addresses wake up from 17-year dormancy as analysts link activity to AI-quantum concerns",
-        "url": "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608"
+        "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
+        "url": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift"
       }
     ],
     "chart": {
@@ -69,28 +73,28 @@
         "BTC"
       ],
       "title": "Bitcoin, 7 days",
-      "note": "From a $61,694 high to a $52,406 low"
+      "note": "From a $61,154 high to a $50,413 low in one week"
     }
   },
   "reading": [
     {
-      "title": "Can AI crack encryption?",
-      "url": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1",
+      "title": "Crypto executives see 'existential' risk for bitcoin amid encryption threat",
+      "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
       "source": "FT Markets",
-      "why": "Sober look at the threat behind today's selloff"
+      "why": "How the industry itself frames the encryption threat"
     },
     {
-      "title": "Nvidia Scandal Prompts Focus on How Best to Counter China on A.I.",
-      "url": "https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html",
-      "source": "NYT Politics",
-      "why": "Chip export policy risk for the AI trade"
+      "title": "The most important indicator in AI hasn't turned red yet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "source": "TechCrunch AI",
+      "why": "A counterweight to today's AI demand panic"
     },
     {
-      "title": "Is OPEC about to implode?",
-      "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
-      "source": "The Economist",
-      "why": "Oil supply politics with WTI at $85"
+      "title": "Are Tech Stocks a Bargain or Are They Heading for Trouble?",
+      "url": "https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
+      "source": "NYT Business",
+      "why": "Valuation context for the tech selloff"
     }
   ],
-  "generated_at": "2026-12-03T12:01:06+00:00"
+  "generated_at": "2026-12-04T14:59:35+00:00"
 }
