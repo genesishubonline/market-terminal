@@ -1,100 +1,100 @@
 {
-  "date": "2026-12-04",
-  "headline": "OpenAI revenue miss report triggers a global AI stock selloff",
-  "headline_url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says",
-  "headline_source": "Bloomberg Technology",
-  "lead": "A report that OpenAI trails its revenue targets hit chip-heavy Asia hardest: KOSPI fell 5.15% and the Nikkei 2.65%, with Wall Street set to open lower.",
+  "date": "2026-12-05",
+  "headline": "Bitcoin drops below $42,000 as liquidations top $7 billion",
+  "headline_url": "https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/",
+  "headline_source": "CryptoSlate",
+  "lead": "BTC is down 27% in a week on encryption-threat fears, and forced selling from leveraged holders and bitcoin-backed loans is now feeding the decline.",
   "chart": {
     "series": [
-      "KOSPI",
-      "N225"
+      "BTC",
+      "GOLD"
     ],
-    "title": "KOSPI vs Nikkei 225, 7 days",
-    "note": "Both still up on the week; KOSPI gave back the most",
+    "title": "Bitcoin vs gold, 7-day % change",
+    "note": "BTC down 27% as gold gains 3%: money left crypto for metal",
     "mark": {
-      "t": "2026-12-04T04:00:00Z",
-      "label": "OpenAI report"
+      "t": "2026-12-05T01:30:00Z",
+      "label": "Slide toward $42K"
     }
   },
   "points": [
     {
-      "title": "円は161円台、財務相会談でも止まらず",
-      "detail": "ドル円は161.04円と7日間で1.31%の円安が進み、日米財務相会談も円買いの材料にはならなかった。",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261204de86518",
-      "source": "NHK 経済"
+      "title": "日経平均、7日ぶり反落で6万円割れ",
+      "detail": "日経平均は2.65%安の59,976円、「OpenAI苦戦」報道を受けて半導体株に売りが広がり、7日ぶりに反落した。",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXMGRNQ1ExSFhYenNsc2ttXzlDWFl4cTFLRk03SFVmSGl2NVNMaUZ6V0lkTGxmOHNYZ3l1QUM3REw5SnZMUnM0di1DUlVKUlRjNHdReTdWVm9HeWFRS1BPSkVlVHFrSDlhNzBlbw?oc=5",
+      "source": "日本経済新聞"
     },
     {
-      "title": "Bitcoin tests $50,000 as ETFs bleed",
-      "detail": "BTC sits at $51,280, down 14.39% in 7 days, as spot ETFs shed $716 million on fears that AI could break encryption; ETH and SOL bounced about 5%.",
-      "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
-      "source": "The Block"
+      "title": "US payrolls post a surprise drop",
+      "detail": "Employers cut 6,000 jobs in November ahead of the Fed decision; the S&P 500 fell 1.47% and the 10-year yield sits at 5.02%.",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business"
     },
     {
-      "title": "Jobs report lands with yields at 5%",
-      "detail": "November payrolls arrive with the US 10Y at 5.076% and VIX up 8.99% to 20.12; a strong print would firm expectations of further Fed hikes.",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORGdsdkdKQWI2bWdMQ0xOVHE2blBMdXdmR1N4Ry10RExINTFNMnFELXJRbklzc1dwX1JNazdUd2NhVjhWYjlVa21jX0JROUxJMC1ZMVNnN0VCeUhodW5XOWN5YUJacTU4QXVCbzdDS002bXJTT1lPWlBiejE0aTJmNUVDOVVoU1B1RHFVTUxmMXZaczFqTjNsOC1iRzFRU3BzZnE4NVBhVTNiUk1ia2JSa2tn?oc=5",
+      "title": "Nvidia delays its 10-Q filing",
+      "detail": "Nvidia delayed its 10-Q and admitted management failings as scrutiny of its CEO mounts; the Nasdaq fell 2.34%, with Huang due before a House panel December 10.",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWkxIOEZzWXlvM1g1bDFmWGZjUVNDeVFJNXJfeEF0blY3LVIyYjMxRnFXLS1Bd21KVXBwQU5JcW4zSkR0OFFtekMtT3B5Umd6a3RoSFNQTm15YzBDbkNFV09HWkVzUndURWp6OWVmWUdkODFEUmtybEpka2E3dW8zLUVuVXp1emFrMjQydDE0SDIyVjdXN3BWQ3FmXzAxX2tJdlhJX3Y2ejdGSGdVci1UV2JHeVc?oc=5",
       "source": "Reuters"
     }
   ],
   "knowledge": {
-    "title_en": "Realized Loss: How On-Chain Data Measures Capitulation",
-    "body_en": "Every bitcoin carries the price at which it last moved on-chain. When a coin moves again at a lower price, the gap is a realized loss. Summing that across all coins spent in a day shows how much pain holders actually locked in, which price alone cannot tell you.\n\nA record spike is called capitulation: holders giving up rather than waiting. Such days often cluster near local lows because forced sellers get exhausted, but they are not a timing signal. Transfers between a holder's own wallets, such as moving coins to safer addresses, can also inflate the figure.",
-    "why_en": "Bitcoin holders just booked their largest realized losses on record as the price tested $50,000, while early miners moving coins to new addresses may be padding the number.",
+    "title_en": "Loan-to-Value: How Bitcoin-Backed Loans Trigger Margin Calls",
+    "body_en": "A bitcoin-backed loan is sized by loan-to-value (LTV): the loan divided by the market value of the pledged coins. The borrower posts more collateral than they borrow, so the lender has a cushion. As the price falls, LTV rises even though the debt has not changed.\n\nLoan agreements set thresholds. At the first, the lender issues a margin call: add collateral or repay part of the loan. At a higher one, the lender may sell the coins to recover the debt. Those sales hit a falling market, push prices lower and lift LTV on other loans, which is how a decline turns into a cascade.",
+    "why_en": "Bitcoin's 27% weekly drop triggered a reported $25 million margin call on Trump Media's $200 million bitcoin-backed loan, and lenders say calls are going out across the industry.",
     "facts": [
       {
         "label": "BTC 7d change",
-        "value": "-14.39%"
+        "value": "-27.1%"
       },
       {
-        "label": "BTC 7d high",
-        "value": "$61,154"
+        "label": "BTC 24h change",
+        "value": "-15.3%"
       },
       {
-        "label": "BTC 7d low",
-        "value": "$50,413"
+        "label": "Reported loan size",
+        "value": "$200M"
       },
       {
-        "label": "Spot ETF outflow",
-        "value": "$716M"
+        "label": "Margin call paid",
+        "value": "$25M"
       }
     ],
     "sources": [
       {
-        "title": "Bitcoin investors just realized their biggest losses ever and Friday's jobs report could make things worse",
-        "url": "https://cryptoslate.com/bitcoin-investors-just-realized-their-biggest-losses-ever-and-fridays-jobs-report-could-make-things-worse/"
+        "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+        "url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan"
       },
       {
-        "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
-        "url": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift"
+        "title": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
+        "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761"
       }
     ],
     "chart": {
       "series": [
         "BTC"
       ],
-      "title": "Bitcoin, 7 days",
-      "note": "From a $61,154 high to a $50,413 low in one week"
+      "title": "Bitcoin, last 7 days",
+      "note": "Each leg down raises LTV on every BTC-backed loan"
     }
   },
   "reading": [
     {
-      "title": "Crypto executives see 'existential' risk for bitcoin amid encryption threat",
-      "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+      "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+      "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+      "source": "CoinDesk",
+      "why": "A lender's view of how far forced selling has spread."
+    },
+    {
+      "title": "How long can investors continue to buy the dip?",
+      "url": "https://www.ft.com/content/44e59c50-8197-49a9-a835-f048f0e5b0a5?syn-25a6b1a6=1",
       "source": "FT Markets",
-      "why": "How the industry itself frames the encryption threat"
+      "why": "Tests the dip-buying habit after a sharp equity reversal."
     },
     {
-      "title": "The most important indicator in AI hasn't turned red yet",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "source": "TechCrunch AI",
-      "why": "A counterweight to today's AI demand panic"
-    },
-    {
-      "title": "Are Tech Stocks a Bargain or Are They Heading for Trouble?",
-      "url": "https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
-      "source": "NYT Business",
-      "why": "Valuation context for the tech selloff"
+      "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
+      "url": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
+      "source": "Decrypt",
+      "why": "Final rule defines which event contracts can list."
     }
   ],
-  "generated_at": "2026-12-04T14:59:35+00:00"
+  "generated_at": "2026-12-05T12:20:25+00:00"
 }
