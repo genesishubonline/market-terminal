@@ -1,100 +1,99 @@
 {
-  "date": "2026-12-05",
-  "headline": "Bitcoin drops below $42,000 as liquidations top $7 billion",
-  "headline_url": "https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/",
-  "headline_source": "CryptoSlate",
-  "lead": "BTC is down 27% in a week on encryption-threat fears, and forced selling from leveraged holders and bitcoin-backed loans is now feeding the decline.",
+  "date": "2026-12-06",
+  "headline": "Bitcoin back at $45K after AI encryption scare, down 25% on week",
+  "headline_url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+  "headline_source": "CoinDesk Policy",
+  "lead": "OpenAI and Anthropic said AI-found cryptography weaknesses pose no immediate threat, lifting BTC 5.3% in 24 hours, but it is still 25% lower on the week.",
   "chart": {
     "series": [
-      "BTC",
-      "GOLD"
+      "BTC"
     ],
-    "title": "Bitcoin vs gold, 7-day % change",
-    "note": "BTC down 27% as gold gains 3%: money left crypto for metal",
+    "title": "Bitcoin, 7 days",
+    "note": "Down 25% in 7 days; bounce began near $41.3K",
     "mark": {
-      "t": "2026-12-05T01:30:00Z",
-      "label": "Slide toward $42K"
+      "t": "2026-12-05T17:30:00Z",
+      "label": "AI labs statement"
     }
   },
   "points": [
     {
-      "title": "日経平均、7日ぶり反落で6万円割れ",
-      "detail": "日経平均は2.65%安の59,976円、「OpenAI苦戦」報道を受けて半導体株に売りが広がり、7日ぶりに反落した。",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXMGRNQ1ExSFhYenNsc2ttXzlDWFl4cTFLRk03SFVmSGl2NVNMaUZ6V0lkTGxmOHNYZ3l1QUM3REw5SnZMUnM0di1DUlVKUlRjNHdReTdWVm9HeWFRS1BPSkVlVHFrSDlhNzBlbw?oc=5",
-      "source": "日本経済新聞"
-    },
-    {
-      "title": "US payrolls post a surprise drop",
-      "detail": "Employers cut 6,000 jobs in November ahead of the Fed decision; the S&P 500 fell 1.47% and the 10-year yield sits at 5.02%.",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business"
-    },
-    {
-      "title": "Nvidia delays its 10-Q filing",
-      "detail": "Nvidia delayed its 10-Q and admitted management failings as scrutiny of its CEO mounts; the Nasdaq fell 2.34%, with Huang due before a House panel December 10.",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWkxIOEZzWXlvM1g1bDFmWGZjUVNDeVFJNXJfeEF0blY3LVIyYjMxRnFXLS1Bd21KVXBwQU5JcW4zSkR0OFFtekMtT3B5Umd6a3RoSFNQTm15YzBDbkNFV09HWkVzUndURWp6OWVmWUdkODFEUmtybEpka2E3dW8zLUVuVXp1emFrMjQydDE0SDIyVjdXN3BWQ3FmXzAxX2tJdlhJX3Y2ejdGSGdVci1UV2JHeVc?oc=5",
+      "title": "Jobs shock lands before Fed week",
+      "detail": "US payrolls unexpectedly fell in November; the S&P 500 lost 1.47% to 7,297.1 and VIX jumped 17% to 21.65, with the 10-year yield at 5.02%.",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejN1dEFoWUNaY1BhWFBsMEluWEowUXI5STZYYnFwblU3TlpHR0pXWnBxSEpWT0xhNXNqam1IMEZvZ0RYSmFtRlpCcWI5Z0RVNTdlNEFJMVR4dnQzTnZnb3RYdzZ6dkkwdHBLTkNpTXVlVm1OSGRrbDdaVFdYMW1HVlB2Z2RoRHNCdTIxQkRmbmNoTW5ycmRtb18xOFp6RGlGRVVIX1hZUkROUUJCTFZQRzZacXQ?oc=5",
       "source": "Reuters"
+    },
+    {
+      "title": "Nvidia delays its quarterly filing",
+      "detail": "Nvidia cited material weaknesses in internal controls; the Nasdaq Composite fell 2.34% to 24,192.3 on Friday, though it is still up 6.24% over seven days.",
+      "url": "https://www.theinformation.com/articles/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls",
+      "source": "The Information"
+    },
+    {
+      "title": "日経平均、6万円を割り込む",
+      "detail": "日経平均は4日に2.65%安の59,976円、ドル円は160.71円。消費税減税法案をめぐる与野党の論戦が財政面の注目点。",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261206de87001",
+      "source": "NHK 政治"
     }
   ],
   "knowledge": {
-    "title_en": "Loan-to-Value: How Bitcoin-Backed Loans Trigger Margin Calls",
-    "body_en": "A bitcoin-backed loan is sized by loan-to-value (LTV): the loan divided by the market value of the pledged coins. The borrower posts more collateral than they borrow, so the lender has a cushion. As the price falls, LTV rises even though the debt has not changed.\n\nLoan agreements set thresholds. At the first, the lender issues a margin call: add collateral or repay part of the loan. At a higher one, the lender may sell the coins to recover the debt. Those sales hit a falling market, push prices lower and lift LTV on other loans, which is how a decline turns into a cascade.",
-    "why_en": "Bitcoin's 27% weekly drop triggered a reported $25 million margin call on Trump Media's $200 million bitcoin-backed loan, and lenders say calls are going out across the industry.",
+    "title_en": "Material Weakness: When Internal Controls Fail",
+    "body_en": "A material weakness is a flaw in a company's internal control over financial reporting serious enough that a material misstatement in its accounts might not be prevented or caught in time. Under the Sarbanes-Oxley Act of 2002, management must assess those controls and disclose any material weakness; for large companies the auditor also gives its own opinion.\n\nIt is not proof the numbers are wrong. It says the process cannot be fully trusted, so extra audit work is needed. That can delay a filing: a company files Form NT 10-Q for a five-day extension, and longer delays can breach listing rules and debt covenants.",
+    "why_en": "Nvidia delayed its 10-Q citing material weaknesses, putting a governance question under the largest AI stock as the Nasdaq fell 2.34% on Friday.",
     "facts": [
       {
-        "label": "BTC 7d change",
-        "value": "-27.1%"
+        "label": "Sarbanes-Oxley Act",
+        "value": "2002"
       },
       {
-        "label": "BTC 24h change",
-        "value": "-15.3%"
+        "label": "10-Q due (large cos)",
+        "value": "40 days"
       },
       {
-        "label": "Reported loan size",
-        "value": "$200M"
+        "label": "NT 10-Q extension",
+        "value": "5 days"
       },
       {
-        "label": "Margin call paid",
-        "value": "$25M"
+        "label": "Nasdaq, Dec 4",
+        "value": "-2.34%"
       }
     ],
     "sources": [
       {
-        "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
-        "url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan"
+        "title": "Nvidia Delays Quarterly Filing, Citing 'Material Weaknesses' in Internal Controls",
+        "url": "https://www.theinformation.com/articles/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls"
       },
       {
-        "title": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
-        "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761"
+        "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+        "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
       }
     ],
     "chart": {
       "series": [
-        "BTC"
+        "IXIC"
       ],
-      "title": "Bitcoin, last 7 days",
-      "note": "Each leg down raises LTV on every BTC-backed loan"
+      "title": "Nasdaq Composite, 7 days",
+      "note": "Fell 2.34% on Dec 4, still +6.24% over 7 days"
     }
   },
   "reading": [
     {
-      "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
-      "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
-      "source": "CoinDesk",
-      "why": "A lender's view of how far forced selling has spread."
+      "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes",
+      "source": "Bloomberg Economics",
+      "why": "Sets up the week's central bank decisions."
     },
     {
-      "title": "How long can investors continue to buy the dip?",
-      "url": "https://www.ft.com/content/44e59c50-8197-49a9-a835-f048f0e5b0a5?syn-25a6b1a6=1",
+      "title": "Wall Street prepares to pull an all-nighter on stock trading",
+      "url": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
       "source": "FT Markets",
-      "why": "Tests the dip-buying habit after a sharp equity reversal."
+      "why": "Round-the-clock US trading changes Asia-hours liquidity."
     },
     {
-      "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
-      "url": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
-      "source": "Decrypt",
-      "why": "Final rule defines which event contracts can list."
+      "title": "BlackRock’s Bitcoin ETF shrank 16.5 times faster than its gold fund during November’s selloff",
+      "url": "https://cryptoslate.com/blackrocks-bitcoin-etf-lost-129m-shares-in-a-month-as-gold-held-on/",
+      "source": "CryptoSlate",
+      "why": "Shows how ETF outflows amplified the BTC drop."
     }
   ],
-  "generated_at": "2026-12-05T12:20:25+00:00"
+  "generated_at": "2026-12-06T13:11:00+00:00"
 }
