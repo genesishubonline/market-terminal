@@ -1,99 +1,95 @@
 {
-  "date": "2026-12-06",
-  "headline": "Bitcoin back at $45K after AI encryption scare, down 25% on week",
-  "headline_url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+  "date": "2026-12-07",
+  "headline": "Bitcoin bounces to $47.6K after two-year low on encryption scare",
+  "headline_url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat",
   "headline_source": "CoinDesk Policy",
-  "lead": "OpenAI and Anthropic said AI-found cryptography weaknesses pose no immediate threat, lifting BTC 5.3% in 24 hours, but it is still 25% lower on the week.",
+  "lead": "BTC is up 5.8% in 24 hours but still down 20% on the week; ETF outflows and Fed week will test whether the bounce holds.",
   "chart": {
     "series": [
       "BTC"
     ],
-    "title": "Bitcoin, 7 days",
-    "note": "Down 25% in 7 days; bounce began near $41.3K",
+    "title": "Bitcoin: rout and rebound",
+    "note": "7d range $41.3K-$61.2K; last $47.6K, still -20% on the week",
     "mark": {
-      "t": "2026-12-05T17:30:00Z",
-      "label": "AI labs statement"
+      "t": "2026-12-05T18:44:00Z",
+      "label": "AI labs: no threat"
     }
   },
   "points": [
     {
-      "title": "Jobs shock lands before Fed week",
-      "detail": "US payrolls unexpectedly fell in November; the S&P 500 lost 1.47% to 7,297.1 and VIX jumped 17% to 21.65, with the 10-year yield at 5.02%.",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejN1dEFoWUNaY1BhWFBsMEluWEowUXI5STZYYnFwblU3TlpHR0pXWnBxSEpWT0xhNXNqam1IMEZvZ0RYSmFtRlpCcWI5Z0RVNTdlNEFJMVR4dnQzTnZnb3RYdzZ6dkkwdHBLTkNpTXVlVm1OSGRrbDdaVFdYMW1HVlB2Z2RoRHNCdTIxQkRmbmNoTW5ycmRtb18xOFp6RGlGRVVIX1hZUkROUUJCTFZQRzZacXQ?oc=5",
+      "title": "日銀、12月利上げへ",
+      "detail": "日銀は12月会合で利上げする見通しだが連続利上げには慎重と関係筋、ドル円は160.37円で円安水準が続く。",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQXZPYXJMamltcnl6bFN4TkRWaExFdG1Vd3RVY3VzN0ZDZmt6RHBNajdBb3RIenVZRHlFd3Q5cmRESG1jSVdac1pWQ2RmV3hTVGl6MzFWN1ZNUS1QM3VrMktVZ1ZkRzZBcmVYTzNOOTlfMEtoaDZrakU1YjRRNmppZUV4bk43RVVXdndhcjlLTDh1WFlOalNxaW9zcEgwbElfdmV6Y2ZUS3Rxeno4UnJjc0hR?oc=5",
       "source": "Reuters"
     },
     {
-      "title": "Nvidia delays its quarterly filing",
-      "detail": "Nvidia cited material weaknesses in internal controls; the Nasdaq Composite fell 2.34% to 24,192.3 on Friday, though it is still up 6.24% over seven days.",
-      "url": "https://www.theinformation.com/articles/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls",
-      "source": "The Information"
+      "title": "Nvidia slides after delayed filing",
+      "detail": "Nvidia fell 4% pre-market after delaying its quarterly report, following Friday's 2.34% Nasdaq drop to 24,192.",
+      "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
+      "source": "FT Technology"
     },
     {
-      "title": "日経平均、6万円を割り込む",
-      "detail": "日経平均は4日に2.65%安の59,976円、ドル円は160.71円。消費税減税法案をめぐる与野党の論戦が財政面の注目点。",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261206de87001",
-      "source": "NHK 政治"
+      "title": "Fed set to hike again",
+      "detail": "The Fed is preparing to raise rates again with the US 10-year yield at 5.02%, up 3.8% on the week, while the 2027 pace is in dispute.",
+      "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
+      "source": "NYT Business"
     }
   ],
   "knowledge": {
-    "title_en": "Material Weakness: When Internal Controls Fail",
-    "body_en": "A material weakness is a flaw in a company's internal control over financial reporting serious enough that a material misstatement in its accounts might not be prevented or caught in time. Under the Sarbanes-Oxley Act of 2002, management must assess those controls and disclose any material weakness; for large companies the auditor also gives its own opinion.\n\nIt is not proof the numbers are wrong. It says the process cannot be fully trusted, so extra audit work is needed. That can delay a filing: a company files Form NT 10-Q for a five-day extension, and longer delays can breach listing rules and debt covenants.",
-    "why_en": "Nvidia delayed its 10-Q citing material weaknesses, putting a governance question under the largest AI stock as the Nasdaq fell 2.34% on Friday.",
+    "title_en": "Difficulty Adjustment: How Bitcoin Keeps Its 10-Minute Clock",
+    "body_en": "Bitcoin targets one block every 10 minutes. Every 2,016 blocks, roughly two weeks, the network compares how long those blocks actually took with the 14-day target and resets mining difficulty to match, capped at a 4x move either way.\n\nBetween resets, difficulty is fixed. If miners switch off after a price drop, blocks arrive more slowly, so fewer new coins are issued and transactions wait longer. The next retarget lowers difficulty, restoring the 10-minute pace and making mining cheaper for those who stayed.",
+    "why_en": "After BTC's 20% weekly slide, issuance is reported to be running about 25 BTC a day short, roughly eight blocks at 3.125 BTC each, which a reset around December 12 could change.",
     "facts": [
       {
-        "label": "Sarbanes-Oxley Act",
-        "value": "2002"
+        "label": "Target block time",
+        "value": "10 min"
       },
       {
-        "label": "10-Q due (large cos)",
-        "value": "40 days"
+        "label": "Retarget interval",
+        "value": "2,016 blocks"
       },
       {
-        "label": "NT 10-Q extension",
-        "value": "5 days"
+        "label": "Block subsidy",
+        "value": "3.125 BTC"
       },
       {
-        "label": "Nasdaq, Dec 4",
-        "value": "-2.34%"
+        "label": "Max change per reset",
+        "value": "4x"
       }
     ],
     "sources": [
       {
-        "title": "Nvidia Delays Quarterly Filing, Citing 'Material Weaknesses' in Internal Controls",
-        "url": "https://www.theinformation.com/articles/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls"
-      },
-      {
-        "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-        "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+        "title": "Bitcoin is creating 25 fewer BTC every day but that could change on December 12",
+        "url": "https://cryptoslate.com/bitcoin-is-creating-25-fewer-btc-every-day-but-that-could-change-on-december-12/"
       }
     ],
     "chart": {
       "series": [
-        "IXIC"
+        "BTC"
       ],
-      "title": "Nasdaq Composite, 7 days",
-      "note": "Fell 2.34% on Dec 4, still +6.24% over 7 days"
+      "title": "Bitcoin, 7 days",
+      "note": "Price drop squeezes miners before difficulty resets"
     }
   },
   "reading": [
     {
-      "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes",
-      "source": "Bloomberg Economics",
-      "why": "Sets up the week's central bank decisions."
+      "title": "New 23-hour-a-day Wall Street trading kicks off",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "why": "US stocks now trade almost around the clock, including Asian hours."
     },
     {
-      "title": "Wall Street prepares to pull an all-nighter on stock trading",
-      "url": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
-      "source": "FT Markets",
-      "why": "Round-the-clock US trading changes Asia-hours liquidity."
+      "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
+      "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
+      "source": "The Block",
+      "why": "Shows how much institutional money left during the rout."
     },
     {
-      "title": "BlackRock’s Bitcoin ETF shrank 16.5 times faster than its gold fund during November’s selloff",
-      "url": "https://cryptoslate.com/blackrocks-bitcoin-etf-lost-129m-shares-in-a-month-as-gold-held-on/",
-      "source": "CryptoSlate",
-      "why": "Shows how ETF outflows amplified the BTC drop."
+      "title": "過去最高の機械受注残高、伸び3割がAI 偏りで景気変動リスク大きく",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VT2ZpdDZHSDlMRDZGenVNVmV1TG03RXpoTUFGM3JTbnNJMEljRFBrcGhGTGNFMlp6VzdXanJ0WHBnR3dXaWRrS3JfaEE1QlZLUldDc0NISHFmQU9oOFllM19JVHlpb1BoVEp1Vw?oc=5",
+      "source": "日経 経済",
+      "why": "日本の設備投資がAI需要にどれだけ依存しているかを示す。"
     }
   ],
-  "generated_at": "2026-12-06T13:11:00+00:00"
+  "generated_at": "2026-12-07T12:01:15+00:00"
 }
