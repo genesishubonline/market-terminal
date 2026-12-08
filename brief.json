@@ -1,95 +1,99 @@
 {
-  "date": "2026-12-07",
-  "headline": "Bitcoin bounces to $47.6K after two-year low on encryption scare",
-  "headline_url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat",
-  "headline_source": "CoinDesk Policy",
-  "lead": "BTC is up 5.8% in 24 hours but still down 20% on the week; ETF outflows and Fed week will test whether the bounce holds.",
+  "date": "2026-12-08",
+  "headline": "Nvidia sell-off drags Nasdaq 1.5%; futures point to a rebound",
+  "headline_url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
+  "headline_source": "FT Technology",
+  "lead": "Testimony on a non-public China agreement turned Nvidia into a policy risk, and with the 10-year at 5% the AI trade has little valuation cushion.",
   "chart": {
     "series": [
-      "BTC"
+      "IXIC"
     ],
-    "title": "Bitcoin: rout and rebound",
-    "note": "7d range $41.3K-$61.2K; last $47.6K, still -20% on the week",
+    "title": "Nasdaq Composite, 7 days",
+    "note": "Nasdaq near its 7-day low of 23,759 after a 1.5% drop",
     "mark": {
-      "t": "2026-12-05T18:44:00Z",
-      "label": "AI labs: no threat"
+      "t": "2026-12-07T14:30:00Z",
+      "label": "Dec 7 sell-off"
     }
   },
   "points": [
     {
-      "title": "日銀、12月利上げへ",
-      "detail": "日銀は12月会合で利上げする見通しだが連続利上げには慎重と関係筋、ドル円は160.37円で円安水準が続く。",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQXZPYXJMamltcnl6bFN4TkRWaExFdG1Vd3RVY3VzN0ZDZmt6RHBNajdBb3RIenVZRHlFd3Q5cmRESG1jSVdac1pWQ2RmV3hTVGl6MzFWN1ZNUS1QM3VrMktVZ1ZkRzZBcmVYTzNOOTlfMEtoaDZrakU1YjRRNmppZUV4bk43RVVXdndhcjlLTDh1WFlOalNxaW9zcEgwbElfdmV6Y2ZUS3Rxeno4UnJjc0hR?oc=5",
-      "source": "Reuters"
+      "title": "日経平均、3日ぶり反発",
+      "detail": "日経平均は0.63%高の59,997円と3日ぶりに反発し、6万円の節目に戻した。米株先物とエヌビディアの時間外上昇が支えた。",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94a3RXNDRxZWJXYlROa25Ibk1HYmViTDVqdEZoMExyVXp3V1l3d3hmaDM4dGs2UTBIc1VmX2V3aFQ4NlV5WmVRd2hCQjkxQWtqWjlPR0hRbFlnZEx3YzdrWnNXNGFGNDhsa2tuMg?oc=5",
+      "source": "日本経済新聞"
     },
     {
-      "title": "Nvidia slides after delayed filing",
-      "detail": "Nvidia fell 4% pre-market after delaying its quarterly report, following Friday's 2.34% Nasdaq drop to 24,192.",
-      "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
-      "source": "FT Technology"
+      "title": "Bitcoin steadies after a 20% week",
+      "detail": "BTC holds $47,820, down 20% in 7 days on quantum-security fears, as ETF inflows return and options stay defensive before the Fed decision.",
+      "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
+      "source": "CoinDesk Policy"
     },
     {
-      "title": "Fed set to hike again",
-      "detail": "The Fed is preparing to raise rates again with the US 10-year yield at 5.02%, up 3.8% on the week, while the 2027 pace is in dispute.",
-      "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
-      "source": "NYT Business"
+      "title": "Small-business gloom meets 5% yields",
+      "detail": "US small-business optimism fell to a two-year low while the 10-year yield sits at 5.004% and gold is up 4.04% on the week.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-small-business-optimism-falls-to-two-year-low-on-glum-outlook",
+      "source": "Bloomberg Economics"
     }
   ],
   "knowledge": {
-    "title_en": "Difficulty Adjustment: How Bitcoin Keeps Its 10-Minute Clock",
-    "body_en": "Bitcoin targets one block every 10 minutes. Every 2,016 blocks, roughly two weeks, the network compares how long those blocks actually took with the 14-day target and resets mining difficulty to match, capped at a 4x move either way.\n\nBetween resets, difficulty is fixed. If miners switch off after a price drop, blocks arrive more slowly, so fewer new coins are issued and transactions wait longer. The next retarget lowers difficulty, restoring the 10-minute pace and making mining cheaper for those who stayed.",
-    "why_en": "After BTC's 20% weekly slide, issuance is reported to be running about 25 BTC a day short, roughly eight blocks at 3.125 BTC each, which a reset around December 12 could change.",
+    "title_en": "Nominal vs Real GDP: Shrinking and Growing at Once",
+    "body_en": "Real GDP measures the volume of output, stripping out price changes; nominal GDP values it at current prices. The gap between them is the GDP deflator, the broadest inflation gauge in an economy. Quarterly figures are usually annualized: one quarter's change compounded over four quarters.\n\nWhen inflation runs hot, the two diverge. Output can shrink in real terms while nominal GDP keeps climbing, because prices do the lifting. Tax revenue, corporate sales, profits and debt ratios are all nominal, so equities and fiscal math can look healthy even as real activity stalls.",
+    "why_en": "Japan's Q3 real GDP was revised down to -0.8% annualized while FY2025 nominal GDP was revised up to 679 trillion yen, with the Nikkei near 60,000.",
     "facts": [
       {
-        "label": "Target block time",
-        "value": "10 min"
+        "label": "Q3 real GDP (ann.)",
+        "value": "-0.8%"
       },
       {
-        "label": "Retarget interval",
-        "value": "2,016 blocks"
+        "label": "FY25 nominal GDP",
+        "value": "¥679tn"
       },
       {
-        "label": "Block subsidy",
-        "value": "3.125 BTC"
+        "label": "Oct real wages",
+        "value": "+0.9%"
       },
       {
-        "label": "Max change per reset",
-        "value": "4x"
+        "label": "Nikkei 225",
+        "value": "59,997.7"
       }
     ],
     "sources": [
       {
-        "title": "Bitcoin is creating 25 fewer BTC every day but that could change on December 12",
-        "url": "https://cryptoslate.com/bitcoin-is-creating-25-fewer-btc-every-day-but-that-could-change-on-december-12/"
+        "title": "実質GDP年率0.8%減に下方修正 7〜9月改定値、住宅や輸出が下振れ",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uNnp3WXUyUlRrLUJhMmV5UzJNVEVFdy1mV3BWNE1tanNpVS10WmhPRm84WS1idG50Qi0xSHd2bGNZY2lSRFdRZl9IZmIySmN2djVkem1kSDlxZW9CRFR3TllZa28yZktqd3JySw?oc=5"
+      },
+      {
+        "title": "25年度の名目GDP679兆円に上振れ インフレ追い風、迫る700兆円",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UWVZwMEtzaVFnQmFpSjNPcEl6dGtSbkY0ejJKQjgySUhySXR6UlpYeVJlbjlmNFgtdWo1bS1kNV9MdnBBLVNaS1B5MjZ5bjVoalFwU3k1ZHNBdGE2a194VVp6aFB6RTBsbDBZNw?oc=5"
       }
     ],
     "chart": {
       "series": [
-        "BTC"
+        "N225"
       ],
-      "title": "Bitcoin, 7 days",
-      "note": "Price drop squeezes miners before difficulty resets"
+      "title": "Nikkei 225, 7 days",
+      "note": "Equities price nominal profits, not real output"
     }
   },
   "reading": [
     {
-      "title": "New 23-hour-a-day Wall Street trading kicks off",
-      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
-      "why": "US stocks now trade almost around the clock, including Asian hours."
+      "why": "The testimony behind the Nvidia sell-off"
     },
     {
-      "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
-      "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
-      "source": "The Block",
-      "why": "Shows how much institutional money left during the rout."
+      "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+      "url": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "why": "Early read on near-round-the-clock US equity trading"
     },
     {
-      "title": "過去最高の機械受注残高、伸び3割がAI 偏りで景気変動リスク大きく",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VT2ZpdDZHSDlMRDZGenVNVmV1TG03RXpoTUFGM3JTbnNJMEljRFBrcGhGTGNFMlp6VzdXanJ0WHBnR3dXaWRrS3JfaEE1QlZLUldDc0NISHFmQU9oOFllM19JVHlpb1BoVEp1Vw?oc=5",
-      "source": "日経 経済",
-      "why": "日本の設備投資がAI需要にどれだけ依存しているかを示す。"
+      "title": "Bitcoin’s quantum security push moves from developer proposals to Wall Street’s infrastructure",
+      "url": "https://cryptoslate.com/bitcoins-quantum-security-push-moves-from-developer-proposals-to-wall-streets-infrastructure/",
+      "source": "CryptoSlate",
+      "why": "How institutions are responding to the quantum scare"
     }
   ],
-  "generated_at": "2026-12-07T12:01:15+00:00"
+  "generated_at": "2026-12-08T12:01:25+00:00"
 }
