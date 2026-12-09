@@ -1,99 +1,92 @@
 {
-  "date": "2026-12-08",
-  "headline": "Nvidia sell-off drags Nasdaq 1.5%; futures point to a rebound",
-  "headline_url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
-  "headline_source": "FT Technology",
-  "lead": "Testimony on a non-public China agreement turned Nvidia into a policy risk, and with the 10-year at 5% the AI trade has little valuation cushion.",
+  "date": "2026-12-09",
+  "headline": "Fed decides today: hike is priced in, the 2027 path is the risk",
+  "headline_url": "https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html",
+  "headline_source": "NYT Business",
+  "lead": "With the 10-year at 5.004% and VIX at 22.71, the move itself matters less than the projected 2027 path for tech, crypto and the dollar.",
   "chart": {
     "series": [
+      "US10Y",
       "IXIC"
     ],
-    "title": "Nasdaq Composite, 7 days",
-    "note": "Nasdaq near its 7-day low of 23,759 after a 1.5% drop",
-    "mark": {
-      "t": "2026-12-07T14:30:00Z",
-      "label": "Dec 7 sell-off"
-    }
+    "title": "US 10Y yield vs Nasdaq, 7 days",
+    "note": "Yields up 1.21%, Nasdaq down 1.18% into the Fed"
   },
   "points": [
     {
-      "title": "日経平均、3日ぶり反発",
-      "detail": "日経平均は0.63%高の59,997円と3日ぶりに反発し、6万円の節目に戻した。米株先物とエヌビディアの時間外上昇が支えた。",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94a3RXNDRxZWJXYlROa25Ibk1HYmViTDVqdEZoMExyVXp3V1l3d3hmaDM4dGs2UTBIc1VmX2V3aFQ4NlV5WmVRd2hCQjkxQWtqWjlPR0hRbFlnZEx3YzdrWnNXNGFGNDhsa2tuMg?oc=5",
+      "title": "日経平均657円安、円は161円台",
+      "detail": "AI・半導体株への売りで日経平均は1.2%安の59,293円、円はFOMC前の持ち高調整で1ドル=161.27円まで下落した。",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1YkpHQ2JadmR4Q0s4ZTRkR2NTbXJMWFROVnVsS2syRnRUbHJhbzNScWxaSEFwVDFGVGZmUnRnczlLUjZWQjhFNmFpUEFLZ3QzMnVOQWFRWG1FWkdDT25HcjhZZXB5RDFENEcxZg?oc=5",
       "source": "日本経済新聞"
     },
     {
-      "title": "Bitcoin steadies after a 20% week",
-      "detail": "BTC holds $47,820, down 20% in 7 days on quantum-security fears, as ETF inflows return and options stay defensive before the Fed decision.",
-      "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
-      "source": "CoinDesk Policy"
+      "title": "ETF buyers return to bitcoin",
+      "detail": "Spot bitcoin ETFs took in $418 million, the biggest daily inflow in over a month, with BTC at $48,567 and still down 17.97% over 7 days.",
+      "url": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
+      "source": "The Block"
     },
     {
-      "title": "Small-business gloom meets 5% yields",
-      "detail": "US small-business optimism fell to a two-year low while the 10-year yield sits at 5.004% and gold is up 4.04% on the week.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-small-business-optimism-falls-to-two-year-low-on-glum-outlook",
-      "source": "Bloomberg Economics"
+      "title": "Nvidia's delayed 10-Q due today",
+      "detail": "Nvidia's delayed 10-Q is due today, just after a chip-diversion indictment tied to a customer; the Nasdaq sits at 24,019.5, down 1.18% over 7 days.",
+      "url": "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323?mod=mw_rss_topstories",
+      "source": "MarketWatch"
     }
   ],
   "knowledge": {
-    "title_en": "Nominal vs Real GDP: Shrinking and Growing at Once",
-    "body_en": "Real GDP measures the volume of output, stripping out price changes; nominal GDP values it at current prices. The gap between them is the GDP deflator, the broadest inflation gauge in an economy. Quarterly figures are usually annualized: one quarter's change compounded over four quarters.\n\nWhen inflation runs hot, the two diverge. Output can shrink in real terms while nominal GDP keeps climbing, because prices do the lifting. Tax revenue, corporate sales, profits and debt ratios are all nominal, so equities and fiscal math can look healthy even as real activity stalls.",
-    "why_en": "Japan's Q3 real GDP was revised down to -0.8% annualized while FY2025 nominal GDP was revised up to 679 trillion yen, with the Nikkei near 60,000.",
+    "title_en": "The Dot Plot: How the Fed Signals Its Rate Path",
+    "body_en": "Four times a year, including December, each Fed policymaker (up to 19) submits an anonymous projection of where the policy rate should be at the end of each of the next few years and in the longer run. Plotted as dots, the median becomes the market's shorthand for the Fed's intended path.\n\nThe dots are not a commitment. They are individual views conditional on each person's own forecast, and they have often been wrong. But when today's rate move is already priced, a shift in the median dot is the surprise: it reprices short-term yields, the dollar and risk assets within minutes.",
+    "why_en": "With today's hike already priced in, the median 2027 dot is what can move the 10-year yield, the yen and bitcoin.",
     "facts": [
       {
-        "label": "Q3 real GDP (ann.)",
-        "value": "-0.8%"
+        "label": "FOMC participants",
+        "value": "19"
       },
       {
-        "label": "FY25 nominal GDP",
-        "value": "¥679tn"
+        "label": "Dot plots per year",
+        "value": "4"
       },
       {
-        "label": "Oct real wages",
-        "value": "+0.9%"
+        "label": "Dot plot since",
+        "value": "2012"
       },
       {
-        "label": "Nikkei 225",
-        "value": "59,997.7"
+        "label": "US 10Y yield",
+        "value": "5.004%"
       }
     ],
     "sources": [
       {
-        "title": "実質GDP年率0.8%減に下方修正 7〜9月改定値、住宅や輸出が下振れ",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uNnp3WXUyUlRrLUJhMmV5UzJNVEVFdy1mV3BWNE1tanNpVS10WmhPRm84WS1idG50Qi0xSHd2bGNZY2lSRFdRZl9IZmIySmN2djVkem1kSDlxZW9CRFR3TllZa28yZktqd3JySw?oc=5"
-      },
-      {
-        "title": "25年度の名目GDP679兆円に上振れ インフレ追い風、迫る700兆円",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UWVZwMEtzaVFnQmFpSjNPcEl6dGtSbkY0ejJKQjgySUhySXR6UlpYeVJlbjlmNFgtdWo1bS1kNV9MdnBBLVNaS1B5MjZ5bjVoalFwU3k1ZHNBdGE2a194VVp6aFB6RTBsbDBZNw?oc=5"
+        "title": "With U.S. rate increase priced in, crypto markets brace for Fed’s 2027 outlook",
+        "url": "https://www.coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook"
       }
     ],
     "chart": {
       "series": [
-        "N225"
+        "US10Y"
       ],
-      "title": "Nikkei 225, 7 days",
-      "note": "Equities price nominal profits, not real output"
+      "title": "US 10Y yield into the Fed",
+      "note": "Holding near 5% ahead of new rate projections"
     }
   },
   "reading": [
     {
-      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "why": "The testimony behind the Nvidia sell-off"
+      "title": "Is bitcoin dead, for real this time?",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
+      "source": "The Economist",
+      "why": "A sober outside view after an 18% weekly drop."
     },
     {
-      "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
-      "url": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "why": "Early read on near-round-the-clock US equity trading"
+      "title": "Japan rewrites its playbook for defending the yen from bears",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSnd5aWpqQ2IzTzdKVHFHRDdYbzk1ZEtxb08yeXBqdUwta214aFgzaUtTZWtjeEpXeV83ZHJhZEJ5UGtBU19idjMxdW8xX3NZQ25DZXV1a1RBR21LV1lxSFFDWWtQYXR3bHlxakRvdV9JQTJQdEdhVkxVX3F1OGJxQlhZbS1yeXVReDlXMGEwWQ?oc=5",
+      "source": "The Japan Times",
+      "why": "Intervention tactics matter with USD/JPY above 161."
     },
     {
-      "title": "Bitcoin’s quantum security push moves from developer proposals to Wall Street’s infrastructure",
-      "url": "https://cryptoslate.com/bitcoins-quantum-security-push-moves-from-developer-proposals-to-wall-streets-infrastructure/",
-      "source": "CryptoSlate",
-      "why": "How institutions are responding to the quantum scare"
+      "title": "Does the Federal Reserve need a bigger balance sheet?",
+      "url": "https://www.ft.com/content/933374cc-c765-4413-85d4-3b54b65d9069?syn-25a6b1a6=1",
+      "source": "FT Markets",
+      "why": "The other Fed lever beyond today's rate decision."
     }
   ],
-  "generated_at": "2026-12-08T12:01:25+00:00"
+  "generated_at": "2026-12-09T12:00:57+00:00"
 }
