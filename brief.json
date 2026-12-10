@@ -1,92 +1,95 @@
 {
-  "date": "2026-12-09",
-  "headline": "Fed decides today: hike is priced in, the 2027 path is the risk",
-  "headline_url": "https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html",
-  "headline_source": "NYT Business",
-  "lead": "With the 10-year at 5.004% and VIX at 22.71, the move itself matters less than the projected 2027 path for tech, crypto and the dollar.",
+  "date": "2026-12-10",
+  "headline": "日銀、12月会合で政策金利1.5%へ利上げ 27年も継続の方針",
+  "headline_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yVzJMTlVsM1Y2MC01RUxmX1owSW9TVjNDUkM2OVBMTkp5eUJCd0Q2SnUtOUZQeFVnNE5UT0Yzb2RpTzQ1ZExfSkJMWl9hLVBlZUgwVDZNdmhDV2hxcVpmU2pwMkdMOTZuZ3VMbg?oc=5",
+  "headline_source": "日本経済新聞",
+  "lead": "日米がそろって利上げを続ける見通しで金利差は縮まりにくく、円は161円台の安値圏にとどまっている。",
   "chart": {
     "series": [
-      "US10Y",
-      "IXIC"
+      "USDJPY"
     ],
-    "title": "US 10Y yield vs Nasdaq, 7 days",
-    "note": "Yields up 1.21%, Nasdaq down 1.18% into the Fed"
+    "title": "ドル円（直近7日間）",
+    "note": "利上げ報道後も161円台、円安基調は変わらず",
+    "mark": {
+      "t": "2026-12-10T05:40:00Z",
+      "label": "日銀利上げ報道"
+    }
   },
   "points": [
     {
-      "title": "日経平均657円安、円は161円台",
-      "detail": "AI・半導体株への売りで日経平均は1.2%安の59,293円、円はFOMC前の持ち高調整で1ドル=161.27円まで下落した。",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1YkpHQ2JadmR4Q0s4ZTRkR2NTbXJMWFROVnVsS2syRnRUbHJhbzNScWxaSEFwVDFGVGZmUnRnczlLUjZWQjhFNmFpUEFLZ3QzMnVOQWFRWG1FWkdDT25HcjhZZXB5RDFENEcxZg?oc=5",
-      "source": "日本経済新聞"
+      "title": "Fed hike keeps stocks on edge",
+      "detail": "After a 0.25-point hike and forecasts of more rises in 2027, the S&P 500 sits at 7,257.5, down 1.51% over seven days, with VIX at 21.37.",
+      "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+      "source": "FT Markets"
     },
     {
-      "title": "ETF buyers return to bitcoin",
-      "detail": "Spot bitcoin ETFs took in $418 million, the biggest daily inflow in over a month, with BTC at $48,567 and still down 17.97% over 7 days.",
-      "url": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
-      "source": "The Block"
+      "title": "Bitcoin slips below $50K",
+      "detail": "BTC trades at $48,242, down 8.65% in seven days, as the hawkish Fed weighs on risk assets; SOL is off 13.25% over the same period.",
+      "url": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph"
     },
     {
-      "title": "Nvidia's delayed 10-Q due today",
-      "detail": "Nvidia's delayed 10-Q is due today, just after a chip-diversion indictment tied to a customer; the Nasdaq sits at 24,019.5, down 1.18% over 7 days.",
-      "url": "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323?mod=mw_rss_topstories",
+      "title": "AI funding strain surfaces",
+      "detail": "Nscale paused data-center construction tied to a $44.6 billion Anthropic deal, with the Nasdaq Composite down 2.08% over seven days.",
+      "url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
       "source": "MarketWatch"
     }
   ],
   "knowledge": {
-    "title_en": "The Dot Plot: How the Fed Signals Its Rate Path",
-    "body_en": "Four times a year, including December, each Fed policymaker (up to 19) submits an anonymous projection of where the policy rate should be at the end of each of the next few years and in the longer run. Plotted as dots, the median becomes the market's shorthand for the Fed's intended path.\n\nThe dots are not a commitment. They are individual views conditional on each person's own forecast, and they have often been wrong. But when today's rate move is already priced, a shift in the median dot is the surprise: it reprices short-term yields, the dollar and risk assets within minutes.",
-    "why_en": "With today's hike already priced in, the median 2027 dot is what can move the 10-year yield, the yen and bitcoin.",
+    "title_en": "The Neutral Rate: When Is Policy Actually Tight?",
+    "body_en": "The neutral rate, or r-star, is the policy rate that neither speeds up nor slows the economy once inflation is at target. It cannot be observed; central banks estimate it from growth, savings and productivity trends, and those estimates move.\n\nPolicy is tight only when the rate sits above neutral. If neutral has risen, a hike that looks aggressive may merely stop policy from being loose. That is why officials can keep raising rates while growth holds up, and why long yields reprice when markets revise their view of where neutral lies.",
+    "why_en": "With the Fed hiking again and the BOJ reported heading to 1.5%, the open question is how far each still is from neutral.",
     "facts": [
       {
-        "label": "FOMC participants",
-        "value": "19"
+        "label": "Fed hike, Dec 9",
+        "value": "0.25 pt"
       },
       {
-        "label": "Dot plots per year",
-        "value": "4"
-      },
-      {
-        "label": "Dot plot since",
-        "value": "2012"
+        "label": "BOJ rate (reported)",
+        "value": "1.5%"
       },
       {
         "label": "US 10Y yield",
-        "value": "5.004%"
+        "value": "4.937%"
       }
     ],
     "sources": [
       {
-        "title": "With U.S. rate increase priced in, crypto markets brace for Fed’s 2027 outlook",
-        "url": "https://www.coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook"
+        "title": "Federal Reserve issues FOMC statement",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+      },
+      {
+        "title": "Do High Interest Rates Actually Bring Down Prices?",
+        "url": "https://www.nytimes.com/2026/12/10/business/economy/high-interest-rates-lower-prices.html"
       }
     ],
     "chart": {
       "series": [
         "US10Y"
       ],
-      "title": "US 10Y yield into the Fed",
-      "note": "Holding near 5% ahead of new rate projections"
+      "title": "US 10Y yield, last 7 days",
+      "note": "Long yields embed the market's guess at neutral"
     }
   },
   "reading": [
     {
-      "title": "Is bitcoin dead, for real this time?",
+      "title": "Yen reaches weakest level since July as Fed hikes interest rates",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tUzFfeUdxZjR5aDBRZjM3d3pBb3hSWWRwYXlwV1AxV19uZnRHY19kQzFKMVZmai1zVDZLWURpSDV3SkVUU193TElRazR3bEZodVltN05QTXJVLUlGOC16Z0NlZkFCc0RIUm9xZnRGc1oxc09jeDBvNlhuMA?oc=5",
+      "source": "The Japan Times",
+      "why": "How the Fed hike is feeding yen weakness"
+    },
+    {
+      "title": "Don’t Count on Kevin Warsh to Stop This Selloff in Stocks",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-10/don-t-count-on-kevin-warsh-to-stop-this-selloff-in-stocks",
+      "source": "Bloomberg Markets",
+      "why": "Why the Fed may not cushion equities"
+    },
+    {
+      "title": "Is Bitcoin dead, for real this time?",
       "url": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
       "source": "The Economist",
-      "why": "A sober outside view after an 18% weekly drop."
-    },
-    {
-      "title": "Japan rewrites its playbook for defending the yen from bears",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSnd5aWpqQ2IzTzdKVHFHRDdYbzk1ZEtxb08yeXBqdUwta214aFgzaUtTZWtjeEpXeV83ZHJhZEJ5UGtBU19idjMxdW8xX3NZQ25DZXV1a1RBR21LV1lxSFFDWWtQYXR3bHlxakRvdV9JQTJQdEdhVkxVX3F1OGJxQlhZbS1yeXVReDlXMGEwWQ?oc=5",
-      "source": "The Japan Times",
-      "why": "Intervention tactics matter with USD/JPY above 161."
-    },
-    {
-      "title": "Does the Federal Reserve need a bigger balance sheet?",
-      "url": "https://www.ft.com/content/933374cc-c765-4413-85d4-3b54b65d9069?syn-25a6b1a6=1",
-      "source": "FT Markets",
-      "why": "The other Fed lever beyond today's rate decision."
+      "why": "A longer view on the crypto drawdown"
     }
   ],
-  "generated_at": "2026-12-09T12:00:57+00:00"
+  "generated_at": "2026-12-10T12:00:58+00:00"
 }
