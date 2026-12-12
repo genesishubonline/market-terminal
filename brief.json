@@ -1,96 +1,92 @@
 {
-  "date": "2026-12-11",
-  "headline": "Tech-led selloff drags S&P 500 down 2.9%, KOSPI nearly 5%",
-  "headline_url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
-  "headline_source": "FT Technology",
-  "lead": "The S&P 500's 2.9% drop spread to Asia, where the Nikkei lost 3.7% and KOSPI 5%; tech is now reported to be stabilising.",
+  "date": "2026-12-12",
+  "headline": "Fed raises rates and signals more tightening in 2027",
+  "headline_url": "https://www.bloomberg.com/news/articles/2026-12-12/world-economy-latest-fed-raises-rates-signals-additional-tightening-in-2027",
+  "headline_source": "Bloomberg Economics",
+  "lead": "Stocks and long yields fell together, a sign markets fear a policy mistake more than inflation: S&P 500 down 4.2% and VIX up 21% on the week.",
   "chart": {
     "series": [
       "SPX",
-      "KOSPI"
+      "US10Y"
     ],
-    "title": "S&P 500 vs KOSPI, 7 days",
-    "note": "Both at 7-day lows: KOSPI down 6.0%, S&P 500 down 4.6%",
+    "title": "S&P 500 vs US 10Y yield, 7 days",
+    "note": "Stocks and yields fell together: a growth scare",
     "mark": {
-      "t": "2026-12-09T19:00:00Z",
-      "label": "Fed hike"
+      "t": "2026-12-09T19:00:00+00:00",
+      "label": "FOMC hike"
     }
   },
   "points": [
     {
-      "title": "円安161円台、財務相がけん制",
-      "detail": "ドル円は161.19円。一時161円台後半と7月以来の円安水準となり、片山財務相と三村財務官がけん制した。",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261211de90282",
-      "source": "NHK 経済"
+      "title": "日経平均、2200円安の急落",
+      "detail": "日経平均は3.71%安の57,595円、AI投資懸念と米利上げ警戒が重なり、夜間先物は820円高の58,580円と一部を戻した。",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04dTFwbHBHWi1YdUc2THBZYnZ6aWV6UHdscmNyLXVjRmp4QlFRdlRSb3JlOVVCYVczVjU3bWxacjBVLTlGVnM2MGpLa0NXQmxyb3NsRUY0QlMwZUZJVE9ZdXluSWMwVlkwb2w0ZA?oc=5",
+      "source": "日本経済新聞"
     },
     {
-      "title": "Bitcoin slips as risk-off spreads",
-      "detail": "BTC fell 2.62% in 24 hours to $46,904 and is nearing a record losing streak as quantum-computing worries and the AI selloff weigh.",
-      "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto",
-      "source": "CoinDesk Policy"
+      "title": "Bitcoin rises as stocks sink",
+      "detail": "BTC is at $47,666, up 10.6% in 7 days, even as holders sent 99,000 BTC to exchanges and ETFs saw outflows.",
+      "url": "https://cryptoslate.com/bitcoin-99000-btc-exchange-inflows-etf-outflows-buyers/",
+      "source": "CryptoSlate"
     },
     {
-      "title": "Oil slides to a 7-day low",
-      "detail": "WTI dropped 5.71% to $77.23, its lowest in a week, while the US 10-year yield sat at 4.93%, near the bottom of its 7-day range.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
-      "source": "Bloomberg Markets"
+      "title": "Anthropic joins the Nasdaq 100",
+      "detail": "Anthropic enters the Nasdaq 100 on December 21, so index trackers must add it while the Nasdaq Composite sits 4.4% lower on the week at 23,584.",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd05pdGF0ajNBM1RackVyYnR1cHFGSDZTaGRfdlBqWjQ1NGtVSWlYWlcwanpHY2xVYm1IRTVuNnFXb2EwbGlPdmtWeEVMbkp6SFF4UXE5QVd2NV9BSXBWSnl6b3pyOTZCMEJjOGRhUFdpREZtSW16bWt5WlV1a2NRODRyWTBmaGRVc05IRmcxYkpqTmFBUzRkbHpGRkRTT2JIU1NaT3RteFNqUHBEUlBNbGY4UGhkbDVLX3V6NV9R?oc=5",
+      "source": "Reuters"
     }
   ],
   "knowledge": {
-    "title_en": "The Rule of 16: Turning the VIX Into a Daily Move",
-    "body_en": "The VIX is the annualized volatility that S&P 500 option prices imply for the next 30 days. To make it intuitive, divide by 16, roughly the square root of 252 trading days. A VIX of 16 implies daily swings of about 1%; a VIX of 25 implies about 1.6%.\n\nThat is a one-standard-deviation move, so options price it to be exceeded on roughly one day in three. The VIX measures expected size, not direction, and it usually rises fastest when stocks fall because demand for downside protection jumps.",
-    "why_en": "With the VIX at 25.27, up 32% in a week, options price S&P 500 daily moves near 1.6%, yet the latest session's 2.9% drop was almost double that.",
+    "title_en": "Reserve Management Purchases: Balance-Sheet Growth That Is Not QE",
+    "body_en": "Reserve management purchases (RMPs) are Fed purchases of Treasury bills made to keep bank reserves ample, not to ease policy. Reserves drain naturally as currency in circulation and the Treasury's cash balance grow; if they become scarce, repo rates spike and the Fed loses control of short-term rates, as in September 2019.\n\nUnlike QE, RMPs target short bills rather than long bonds, so they are not meant to push down long yields or signal a rate path. That is why the Fed can raise rates and grow its balance sheet at once: the rate sets the price of money, RMPs maintain the plumbing.",
+    "why_en": "The NY Fed said it will restart these purchases in the same week the Fed raised rates, which looks contradictory but is not.",
     "facts": [
       {
-        "label": "VIX now",
-        "value": "25.27"
+        "label": "2019 bill purchases",
+        "value": "$60B/month"
       },
       {
-        "label": "Implied daily move",
-        "value": "~1.6%"
+        "label": "US 10Y yield",
+        "value": "4.883%"
       },
       {
-        "label": "VIX 7-day range",
-        "value": "18.3-27.41"
-      },
-      {
-        "label": "Trading days per year",
-        "value": "252"
+        "label": "10Y, 7-day change",
+        "value": "-3.42%"
       }
     ],
     "sources": [
       {
-        "title": "The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow",
-        "url": "https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46?mod=mw_rss_topstories"
+        "title": "NY Fed to restart reserve management purchases",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWXJiZktSSi1MRHRzMTZEc0JlQzdwelpMN2VHM0tMc3F4UG91YnlRZFlrMUFEMlVKb1I4aUdVSW9zN0dLWGZHUTZ4cmNKdnVtaXh0QVk2M2xzT2VVNDVTeUU0VjhLV3M0ZEZHZ3dzdkJXLVZNNHJidlNnMjg1Wkw0WlM3QXhEcDQwNnlnZzctN25NUQ?oc=5"
       }
     ],
     "chart": {
       "series": [
-        "VIX"
+        "US10Y"
       ],
-      "title": "VIX, 7 days",
-      "note": "From 18.3 to a 27.41 peak; now 25.27"
+      "title": "US 10Y yield, 7 days",
+      "note": "RMPs buy bills; the 10Y moves on its own drivers"
     }
   },
   "reading": [
     {
-      "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
-      "url": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "why": "Links the Fed hike to stress in AI debt and credit"
+      "title": "Chart of the Week: Korea and Taiwan are US chip stock proxies",
+      "url": "https://www.ft.com/content/9555e029-538c-4432-804c-6e8c87da1996?syn-25a6b1a6=1",
+      "source": "FT Technology",
+      "why": "Explains why KOSPI fell 5% with US chip stocks"
     },
     {
-      "title": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
-      "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
+      "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
       "source": "The Block",
-      "why": "Final US stablecoin rule for bank issuers is now set"
+      "why": "Miner stress is the next supply risk for BTC"
     },
     {
-      "title": "Nvidia Shift to Renting Out Chips Could Ease Neoclouds’ Credit Crisis",
-      "url": "https://www.theinformation.com/articles/nvidia-shift-renting-chips-ease-neoclouds-credit-crisis",
-      "source": "The Information",
-      "why": "How Nvidia's new model could change AI financing risk"
+      "title": "Stock Market Outlook: Why a Violent End to 2026 Could Lead to a Solid 2027",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYSjdMU3lValA0VC1mNkttTW1TcDZlSUhMLW5GUDFDTXo5UFJ4NkNhVXFBc2wtMnRhTTM5NGZqSzJrMGtlc0U1eUp1aml1OVpVZzVvMnEzRTVHUjZHU3NNRVJiRGsyRkFrMUd2X01XaFZoeTR5OXc?oc=5",
+      "source": "Barron's",
+      "why": "The bull case after a 4% weekly drop"
     }
   ],
-  "generated_at": "2026-12-11T14:36:06+00:00"
+  "generated_at": "2026-12-12T12:01:12+00:00"
 }
