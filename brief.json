@@ -1,92 +1,97 @@
 {
-  "date": "2026-12-12",
-  "headline": "Fed raises rates and signals more tightening in 2027",
-  "headline_url": "https://www.bloomberg.com/news/articles/2026-12-12/world-economy-latest-fed-raises-rates-signals-additional-tightening-in-2027",
-  "headline_source": "Bloomberg Economics",
-  "lead": "Stocks and long yields fell together, a sign markets fear a policy mistake more than inflation: S&P 500 down 4.2% and VIX up 21% on the week.",
+  "date": "2026-12-13",
+  "headline": "日経平均3.7%安の57,595円、AI投資不安のまま日銀会合の週へ",
+  "headline_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vb3JHclZETVp6WU51ZTB6YnQwQlZPdDhjdW53YWptaUJWNXdEWWtQcmNGUWpDLUNnRVIyQS1RWEtDMmlUZFo0U0syaXNSSnR1YU9mZHpPNnJyNWhPa2Jqcjl6aVExRXh6Tm5qbA?oc=5",
+  "headline_source": "日本経済新聞",
+  "lead": "AI投資の不透明感と米利上げが重なり、日銀会合を控える今週も日本株は荒い値動きが続きやすい。",
   "chart": {
     "series": [
-      "SPX",
-      "US10Y"
+      "N225",
+      "IXIC"
     ],
-    "title": "S&P 500 vs US 10Y yield, 7 days",
-    "note": "Stocks and yields fell together: a growth scare",
+    "title": "日経平均とナスダック（7日間）",
+    "note": "日経は7日で5.4%安、期間安値の57,595円で週を終えた",
     "mark": {
-      "t": "2026-12-09T19:00:00+00:00",
-      "label": "FOMC hike"
+      "t": "2026-12-09T19:00:00Z",
+      "label": "FOMC利上げ"
     }
   },
   "points": [
     {
-      "title": "日経平均、2200円安の急落",
-      "detail": "日経平均は3.71%安の57,595円、AI投資懸念と米利上げ警戒が重なり、夜間先物は820円高の58,580円と一部を戻した。",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04dTFwbHBHWi1YdUc2THBZYnZ6aWV6UHdscmNyLXVjRmp4QlFRdlRSb3JlOVVCYVczVjU3bWxacjBVLTlGVnM2MGpLa0NXQmxyb3NsRUY0QlMwZUZJVE9ZdXluSWMwVlkwb2w0ZA?oc=5",
-      "source": "日本経済新聞"
+      "title": "G-7 hike sweep closes out 2026",
+      "detail": "ECB, BOE and BOJ hikes are expected to follow the Fed's, with the US 10Y at 4.88% and the VIX at 23.25, up 21% in 7 days.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/ecb-boe-boj-rate-hikes-to-complete-g-7-sweep-in-finale-of-2026",
+      "source": "Bloomberg Economics"
     },
     {
-      "title": "Bitcoin rises as stocks sink",
-      "detail": "BTC is at $47,666, up 10.6% in 7 days, even as holders sent 99,000 BTC to exchanges and ETFs saw outflows.",
-      "url": "https://cryptoslate.com/bitcoin-99000-btc-exchange-inflows-etf-outflows-buyers/",
-      "source": "CryptoSlate"
+      "title": "Bitcoin ETFs snap six-week outflow streak",
+      "detail": "US spot Bitcoin ETFs drew $571 million last week as BTC held $47,659, up 3.26% over 7 days while the S&P 500 fell 4.22%.",
+      "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+      "source": "The Block"
     },
     {
-      "title": "Anthropic joins the Nasdaq 100",
-      "detail": "Anthropic enters the Nasdaq 100 on December 21, so index trackers must add it while the Nasdaq Composite sits 4.4% lower on the week at 23,584.",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd05pdGF0ajNBM1RackVyYnR1cHFGSDZTaGRfdlBqWjQ1NGtVSWlYWlcwanpHY2xVYm1IRTVuNnFXb2EwbGlPdmtWeEVMbkp6SFF4UXE5QVd2NV9BSXBWSnl6b3pyOTZCMEJjOGRhUFdpREZtSW16bWt5WlV1a2NRODRyWTBmaGRVc05IRmcxYkpqTmFBUzRkbHpGRkRTT2JIU1NaT3RteFNqUHBEUlBNbGY4UGhkbDVLX3V6NV9R?oc=5",
-      "source": "Reuters"
+      "title": "OpenAI slowdown deepens AI spending doubts",
+      "detail": "A reported major revenue slowdown at OpenAI lands with the Nasdaq down 4.4% over 7 days and chip-heavy KOSPI off 5.99%.",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch AI"
     }
   ],
   "knowledge": {
-    "title_en": "Reserve Management Purchases: Balance-Sheet Growth That Is Not QE",
-    "body_en": "Reserve management purchases (RMPs) are Fed purchases of Treasury bills made to keep bank reserves ample, not to ease policy. Reserves drain naturally as currency in circulation and the Treasury's cash balance grow; if they become scarce, repo rates spike and the Fed loses control of short-term rates, as in September 2019.\n\nUnlike QE, RMPs target short bills rather than long bonds, so they are not meant to push down long yields or signal a rate path. That is why the Fed can raise rates and grow its balance sheet at once: the rate sets the price of money, RMPs maintain the plumbing.",
-    "why_en": "The NY Fed said it will restart these purchases in the same week the Fed raised rates, which looks contradictory but is not.",
+    "title_en": "Price-Weighted vs Cap-Weighted: Why the Nikkei Swings More Than TOPIX",
+    "body_en": "The Nikkei 225 is price-weighted: each stock's influence depends on its share price (adjusted by a price factor), not its market value. A handful of high-priced names, mostly chip-equipment and tech-related stocks, therefore carry an outsized share of the index.\n\nTOPIX is weighted by free-float market capitalization, so banks, automakers and other large companies count for more. When AI and semiconductor sentiment swings, the Nikkei moves more than TOPIX in both directions. The gap between the two is a quick read on whether a sell-off is tech-led or broad.",
+    "why_en": "The Nikkei lost 5.39% over 7 days against 4.54% for TOPIX, the signature of a sell-off led by AI-linked, high-priced names.",
     "facts": [
       {
-        "label": "2019 bill purchases",
-        "value": "$60B/month"
+        "label": "Nikkei 225 7d",
+        "value": "-5.39%"
       },
       {
-        "label": "US 10Y yield",
-        "value": "4.883%"
+        "label": "TOPIX 7d",
+        "value": "-4.54%"
       },
       {
-        "label": "10Y, 7-day change",
-        "value": "-3.42%"
+        "label": "Nikkei weighting",
+        "value": "Price"
+      },
+      {
+        "label": "TOPIX weighting",
+        "value": "Float cap"
       }
     ],
     "sources": [
       {
-        "title": "NY Fed to restart reserve management purchases",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWXJiZktSSi1MRHRzMTZEc0JlQzdwelpMN2VHM0tMc3F4UG91YnlRZFlrMUFEMlVKb1I4aUdVSW9zN0dLWGZHUTZ4cmNKdnVtaXh0QVk2M2xzT2VVNDVTeUU0VjhLV3M0ZEZHZ3dzdkJXLVZNNHJidlNnMjg1Wkw0WlM3QXhEcDQwNnlnZzctN25NUQ?oc=5"
+        "title": "日経平均株価、一時2000円安 米データセンター建設中止が重荷",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jelZWWmtjbmNMY1p3WEQzSkhPeWZuemJBWHlLNFFlbzI2eVdvMHJZc1ExWmlNbEFMbHhPQ0o2dXp6TVkxWWVfZmNQZU9pQ2tBYmVWOGFCNjlFV2c2Y1hESkdjc3RMQlptcHZsVg?oc=5"
       }
     ],
     "chart": {
       "series": [
-        "US10Y"
+        "N225",
+        "TOPIX"
       ],
-      "title": "US 10Y yield, 7 days",
-      "note": "RMPs buy bills; the 10Y moves on its own drivers"
+      "title": "Nikkei 225 vs TOPIX, 7 days",
+      "note": "Nikkei fell further: -5.39% vs -4.54% for TOPIX"
     }
   },
   "reading": [
     {
+      "title": "Yen hovers near levels strategists flag for intervention risks",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcWFTXzZlQlZDZHdvV0VCcnhEVzhVa19DVWFRWkRfVjY2OWZQQVNBLVdjR0ZLTERMck9ZUS1UWGxUeEp0YU5XWlQzamZ2NnlTNzQ1TDNMR3o0aEppa0JPQnU4YXlBbDlJUmY0TVE3Z1kweFdEbmd6SWFLZWJRMkt1LTFYQi1Ec3N0di15MklrNA?oc=5",
+      "source": "The Japan Times",
+      "why": "161円台、介入警戒水準での攻防を確認できる"
+    },
+    {
+      "title": "Fed's Cook says central bank has more rate hikes ahead of it",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTQ5ZEF2Um9jaUtiVVlNT0U1Nk8zUWN3aVhaV3BVVHlVcHNTODJUT2w0Rzk5dVl0YjZxTEI5NDBmc1Y1VFI4Z0hITzVVMTREUmlQek1KaVVvNnJXSEdzMjJDb3o0dW9adkJBV1cwZUVFenNSNVlyYVZBUVVhUkUxWHBNcl93SkxjeHQzWE16aDFSM1NNcWdWSHJxVGVUY2J0UVVXcw?oc=5",
+      "source": "Reuters Regulation",
+      "why": "Signals the Fed's hiking path is not finished"
+    },
+    {
       "title": "Chart of the Week: Korea and Taiwan are US chip stock proxies",
       "url": "https://www.ft.com/content/9555e029-538c-4432-804c-6e8c87da1996?syn-25a6b1a6=1",
-      "source": "FT Technology",
-      "why": "Explains why KOSPI fell 5% with US chip stocks"
-    },
-    {
-      "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
-      "source": "The Block",
-      "why": "Miner stress is the next supply risk for BTC"
-    },
-    {
-      "title": "Stock Market Outlook: Why a Violent End to 2026 Could Lead to a Solid 2027",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYSjdMU3lValA0VC1mNkttTW1TcDZlSUhMLW5GUDFDTXo5UFJ4NkNhVXFBc2wtMnRhTTM5NGZqSzJrMGtlc0U1eUp1aml1OVpVZzVvMnEzRTVHUjZHU3NNRVJiRGsyRkFrMUd2X01XaFZoeTR5OXc?oc=5",
-      "source": "Barron's",
-      "why": "The bull case after a 4% weekly drop"
+      "source": "FT Markets",
+      "why": "Explains why KOSPI fell hardest in the AI sell-off"
     }
   ],
-  "generated_at": "2026-12-12T12:01:12+00:00"
+  "generated_at": "2026-12-13T12:00:59+00:00"
 }
