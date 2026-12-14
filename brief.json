@@ -1,97 +1,99 @@
 {
-  "date": "2026-12-13",
-  "headline": "日経平均3.7%安の57,595円、AI投資不安のまま日銀会合の週へ",
-  "headline_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vb3JHclZETVp6WU51ZTB6YnQwQlZPdDhjdW53YWptaUJWNXdEWWtQcmNGUWpDLUNnRVIyQS1RWEtDMmlUZFo0U0syaXNSSnR1YU9mZHpPNnJyNWhPa2Jqcjl6aVExRXh6Tm5qbA?oc=5",
-  "headline_source": "日本経済新聞",
-  "lead": "AI投資の不透明感と米利上げが重なり、日銀会合を控える今週も日本株は荒い値動きが続きやすい。",
+  "date": "2026-12-14",
+  "headline": "Worst December start for stocks since 2018, with Oracle up next",
+  "headline_url": "https://www.marketwatch.com/story/stocks-are-off-to-their-worst-december-start-since-2018-now-comes-oracle-3c234d88?mod=mw_rss_topstories",
+  "headline_source": "MarketWatch",
+  "lead": "The S&P 500 is down 4.2% in seven days with VIX at 23.25; Oracle, Micron and a run of central bank decisions set the tone.",
   "chart": {
     "series": [
-      "N225",
-      "IXIC"
+      "SPX"
     ],
-    "title": "日経平均とナスダック（7日間）",
-    "note": "日経は7日で5.4%安、期間安値の57,595円で週を終えた",
+    "title": "S&P 500, last 7 sessions",
+    "note": "Down 4.2% from the 7,410 high; sitting near the 7,046 low",
     "mark": {
       "t": "2026-12-09T19:00:00Z",
-      "label": "FOMC利上げ"
+      "label": "FOMC statement"
     }
   },
   "points": [
     {
-      "title": "G-7 hike sweep closes out 2026",
-      "detail": "ECB, BOE and BOJ hikes are expected to follow the Fed's, with the US 10Y at 4.88% and the VIX at 23.25, up 21% in 7 days.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-12/ecb-boe-boj-rate-hikes-to-complete-g-7-sweep-in-finale-of-2026",
-      "source": "Bloomberg Economics"
+      "title": "短観、景況感は1991年以来の高水準",
+      "detail": "日銀短観で企業の景況感が1991年以来の高水準となり、日経平均は1.94%高の58,678円に反発したが、週間ではなお5.48%安、ドル円は161.93円。",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbWI4QjdidkJYTGZWNk5DZ1o1S2FoeWU3dnZZMXVTSndRWnhfQnhKRm5IMlU5ZVAyelIyTmdIMGMtelBpV0dJZkQ4MWxTRFcyeUE1Q2JQV2dGWDJoSVhXQVRkNjlBUXJvMC12N2xHdzNhdW1sRHVjRWd1MGh0c1JwYTBwNA?oc=5",
+      "source": "The Japan Times"
     },
     {
-      "title": "Bitcoin ETFs snap six-week outflow streak",
-      "detail": "US spot Bitcoin ETFs drew $571 million last week as BTC held $47,659, up 3.26% over 7 days while the S&P 500 fell 4.22%.",
-      "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
-      "source": "The Block"
+      "title": "Bitcoin ETF inflows return, price does not",
+      "detail": "Spot Bitcoin ETFs took in $571M, their first weekly inflow in seven weeks, yet BTC is down 1.68% in 24 hours at $46,842.",
+      "url": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph"
     },
     {
-      "title": "OpenAI slowdown deepens AI spending doubts",
-      "detail": "A reported major revenue slowdown at OpenAI lands with the Nasdaq down 4.4% over 7 days and chip-heavy KOSPI off 5.99%.",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "source": "TechCrunch AI"
+      "title": "AI buildout leans harder on debt",
+      "detail": "Chip-backed AI debt deals have passed $200bn, a growing credit link to a tech sector where the Nasdaq has dropped 4.4% in seven days.",
+      "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
+      "source": "FT Technology"
     }
   ],
   "knowledge": {
-    "title_en": "Price-Weighted vs Cap-Weighted: Why the Nikkei Swings More Than TOPIX",
-    "body_en": "The Nikkei 225 is price-weighted: each stock's influence depends on its share price (adjusted by a price factor), not its market value. A handful of high-priced names, mostly chip-equipment and tech-related stocks, therefore carry an outsized share of the index.\n\nTOPIX is weighted by free-float market capitalization, so banks, automakers and other large companies count for more. When AI and semiconductor sentiment swings, the Nikkei moves more than TOPIX in both directions. The gap between the two is a quick read on whether a sell-off is tech-led or broad.",
-    "why_en": "The Nikkei lost 5.39% over 7 days against 4.54% for TOPIX, the signature of a sell-off led by AI-linked, high-priced names.",
+    "title_en": "The Tankan Diffusion Index: How Japan Measures Business Mood",
+    "body_en": "The Tankan is the Bank of Japan's quarterly survey of thousands of companies. Its headline number is a diffusion index: the share of firms calling business conditions favorable minus the share calling them unfavorable. It runs from -100 to +100, and zero means optimists and pessimists are evenly split.\n\nA diffusion index measures breadth, not size. It says how many firms feel better, not how much better, and every firm counts equally within its group. The BOJ reads it alongside the survey's capex plans, price expectations and labor-shortage gauges when judging whether the economy can absorb higher rates.",
+    "why_en": "Today's Tankan showed business confidence at its highest since 1991, landing with USD/JPY at 161.93 and the Nikkei rebounding 1.94%.",
     "facts": [
       {
-        "label": "Nikkei 225 7d",
-        "value": "-5.39%"
+        "label": "DI range",
+        "value": "-100 to +100"
       },
       {
-        "label": "TOPIX 7d",
-        "value": "-4.54%"
+        "label": "Frequency",
+        "value": "Quarterly"
       },
       {
-        "label": "Nikkei weighting",
-        "value": "Price"
+        "label": "Confidence high since",
+        "value": "1991"
       },
       {
-        "label": "TOPIX weighting",
-        "value": "Float cap"
+        "label": "USD/JPY",
+        "value": "161.93"
       }
     ],
     "sources": [
       {
-        "title": "日経平均株価、一時2000円安 米データセンター建設中止が重荷",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jelZWWmtjbmNMY1p3WEQzSkhPeWZuemJBWHlLNFFlbzI2eVdvMHJZc1ExWmlNbEFMbHhPQ0o2dXp6TVkxWWVfZmNQZU9pQ2tBYmVWOGFCNjlFV2c2Y1hESkdjc3RMQlptcHZsVg?oc=5"
+        "title": "短観（12月）＜概要、要旨＞",
+        "url": "http://www.boj.or.jp/statistics/tk/tankan12a.htm"
+      },
+      {
+        "title": "Tankan shows business confidence at highest levels since 1991",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbWI4QjdidkJYTGZWNk5DZ1o1S2FoeWU3dnZZMXVTSndRWnhfQnhKRm5IMlU5ZVAyelIyTmdIMGMtelBpV0dJZkQ4MWxTRFcyeUE1Q2JQV2dGWDJoSVhXQVRkNjlBUXJvMC12N2xHdzNhdW1sRHVjRWd1MGh0c1JwYTBwNA?oc=5"
       }
     ],
     "chart": {
       "series": [
-        "N225",
-        "TOPIX"
+        "N225"
       ],
-      "title": "Nikkei 225 vs TOPIX, 7 days",
-      "note": "Nikkei fell further: -5.39% vs -4.54% for TOPIX"
+      "title": "Nikkei 225, last 7 days",
+      "note": "Up 1.9% on Tankan day, still 5.5% lower on the week"
     }
   },
   "reading": [
     {
-      "title": "Yen hovers near levels strategists flag for intervention risks",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcWFTXzZlQlZDZHdvV0VCcnhEVzhVa19DVWFRWkRfVjY2OWZQQVNBLVdjR0ZLTERMck9ZUS1UWGxUeEp0YU5XWlQzamZ2NnlTNzQ1TDNMR3o0aEppa0JPQnU4YXlBbDlJUmY0TVE3Z1kweFdEbmd6SWFLZWJRMkt1LTFYQi1Ec3N0di15MklrNA?oc=5",
-      "source": "The Japan Times",
-      "why": "161円台、介入警戒水準での攻防を確認できる"
+      "title": "The bond market is trying to tell us something. Risk assets may not like it",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it",
+      "source": "CoinDesk",
+      "why": "Links the 4.88% 10-year yield to crypto and equity risk."
     },
     {
-      "title": "Fed's Cook says central bank has more rate hikes ahead of it",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTQ5ZEF2Um9jaUtiVVlNT0U1Nk8zUWN3aVhaV3BVVHlVcHNTODJUT2w0Rzk5dVl0YjZxTEI5NDBmc1Y1VFI4Z0hITzVVMTREUmlQek1KaVVvNnJXSEdzMjJDb3o0dW9adkJBV1cwZUVFenNSNVlyYVZBUVVhUkUxWHBNcl93SkxjeHQzWE16aDFSM1NNcWdWSHJxVGVUY2J0UVVXcw?oc=5",
-      "source": "Reuters Regulation",
-      "why": "Signals the Fed's hiking path is not finished"
+      "title": "Eight Risks for the Global Economy in 2027",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-14/eight-risks-for-the-global-economy-in-2027",
+      "source": "Bloomberg Economics",
+      "why": "A compact map of next year's macro risks."
     },
     {
-      "title": "Chart of the Week: Korea and Taiwan are US chip stock proxies",
-      "url": "https://www.ft.com/content/9555e029-538c-4432-804c-6e8c87da1996?syn-25a6b1a6=1",
-      "source": "FT Markets",
-      "why": "Explains why KOSPI fell hardest in the AI sell-off"
+      "title": "Fed Governor Targeted by Trump to Face Fresh Scrutiny from White House",
+      "url": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
+      "source": "NYT Business",
+      "why": "Fed independence is back in play for rates and the dollar."
     }
   ],
-  "generated_at": "2026-12-13T12:00:59+00:00"
+  "generated_at": "2026-12-14T13:40:58+00:00"
 }
