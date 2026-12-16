@@ -1,15 +1,16 @@
 {
-  "date": "2026-12-14",
-  "headline": "Worst December start for stocks since 2018, with Oracle up next",
-  "headline_url": "https://www.marketwatch.com/story/stocks-are-off-to-their-worst-december-start-since-2018-now-comes-oracle-3c234d88?mod=mw_rss_topstories",
-  "headline_source": "MarketWatch",
-  "lead": "The S&P 500 is down 4.2% in seven days with VIX at 23.25; Oracle, Micron and a run of central bank decisions set the tone.",
+  "date": "2026-12-16",
+  "headline": "Nvidia stock halves from October's record high",
+  "headline_url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1",
+  "headline_source": "FT Technology",
+  "lead": "The AI trade's bellwether has lost half its value, pulling the S&P 500 to a 7-day low, down 4.9% on the week, with VIX at 24.55.",
   "chart": {
     "series": [
-      "SPX"
+      "SPX",
+      "IXIC"
     ],
-    "title": "S&P 500, last 7 sessions",
-    "note": "Down 4.2% from the 7,410 high; sitting near the 7,046 low",
+    "title": "S&P 500 vs Nasdaq, 7-day % change",
+    "note": "Both end at 7-day lows; S&P 500 down 4.9%",
     "mark": {
       "t": "2026-12-09T19:00:00Z",
       "label": "FOMC statement"
@@ -17,83 +18,83 @@
   },
   "points": [
     {
-      "title": "短観、景況感は1991年以来の高水準",
-      "detail": "日銀短観で企業の景況感が1991年以来の高水準となり、日経平均は1.94%高の58,678円に反発したが、週間ではなお5.48%安、ドル円は161.93円。",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbWI4QjdidkJYTGZWNk5DZ1o1S2FoeWU3dnZZMXVTSndRWnhfQnhKRm5IMlU5ZVAyelIyTmdIMGMtelBpV0dJZkQ4MWxTRFcyeUE1Q2JQV2dGWDJoSVhXQVRkNjlBUXJvMC12N2xHdzNhdW1sRHVjRWd1MGh0c1JwYTBwNA?oc=5",
-      "source": "The Japan Times"
+      "title": "日経平均は続落、165円安",
+      "detail": "日経平均は165円安の5万8033円で大引け、前場の713円安からAI・半導体株が持ち直し下げ幅を縮小した。",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DV0pmeVQxemNuMnFHa0tZdWVNRGFwR3YtcGFGWV9ib19RSlJuZEk0QmJlU2dYN3Zxb0h2ZEpoM0txZzd3TEg3ZzBFRHllRDA5TndFU2hhOFJnaFlxeHBZVVp5SzV6VFdFZ1d1Mg?oc=5",
+      "source": "日本経済新聞"
     },
     {
-      "title": "Bitcoin ETF inflows return, price does not",
-      "detail": "Spot Bitcoin ETFs took in $571M, their first weekly inflow in seven weeks, yet BTC is down 1.68% in 24 hours at $46,842.",
-      "url": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "title": "Bond buyers return near 5%",
+      "detail": "The US 10-year yield eased to 4.839% from a 7-day high of 5.024% as 5% yields draw investors back after six years of losses.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/after-six-years-of-bond-losses-5-yields-lure-wall-street-back",
+      "source": "Bloomberg Markets"
+    },
+    {
+      "title": "Bitcoin slides toward $40K",
+      "detail": "BTC fell 3.46% in 24 hours to $43,892, down 11.65% on the week; CryptoQuant's CEO sees a bottom at $40K or a slide to $30K.",
+      "url": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph"
-    },
-    {
-      "title": "AI buildout leans harder on debt",
-      "detail": "Chip-backed AI debt deals have passed $200bn, a growing credit link to a tech sector where the Nasdaq has dropped 4.4% in seven days.",
-      "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
-      "source": "FT Technology"
     }
   ],
   "knowledge": {
-    "title_en": "The Tankan Diffusion Index: How Japan Measures Business Mood",
-    "body_en": "The Tankan is the Bank of Japan's quarterly survey of thousands of companies. Its headline number is a diffusion index: the share of firms calling business conditions favorable minus the share calling them unfavorable. It runs from -100 to +100, and zero means optimists and pessimists are evenly split.\n\nA diffusion index measures breadth, not size. It says how many firms feel better, not how much better, and every firm counts equally within its group. The BOJ reads it alongside the survey's capex plans, price expectations and labor-shortage gauges when judging whether the economy can absorb higher rates.",
-    "why_en": "Today's Tankan showed business confidence at its highest since 1991, landing with USD/JPY at 161.93 and the Nikkei rebounding 1.94%.",
+    "title_en": "Drawdown Math: Why a 50% Loss Needs a 100% Gain",
+    "body_en": "Percentage losses and gains are not symmetric, because a gain is measured from the smaller base left after the loss. The gain needed to recover is loss / (1 - loss): a 10% drop needs 11.1%, 20% needs 25%, 50% needs 100%, and 80% needs 400%.\n\nThe same math creates volatility drag. Up 10% then down 10% leaves you 1% lower, so a volatile asset's compound return trails its average return. This is why deep drawdowns take far longer to repair than to form, and why risk managers cap losses before they cap gains.",
+    "why_en": "A stock that has halved must double to regain its high, and Bitcoin's 11.65% weekly drop needs a 13.2% rally just to get back to where it started.",
     "facts": [
       {
-        "label": "DI range",
-        "value": "-100 to +100"
+        "label": "Recover from -50%",
+        "value": "+100%"
       },
       {
-        "label": "Frequency",
-        "value": "Quarterly"
+        "label": "Recover from -20%",
+        "value": "+25%"
       },
       {
-        "label": "Confidence high since",
-        "value": "1991"
+        "label": "BTC 7d change",
+        "value": "-11.65%"
       },
       {
-        "label": "USD/JPY",
-        "value": "161.93"
+        "label": "BTC needs to recover",
+        "value": "+13.2%"
       }
     ],
     "sources": [
       {
-        "title": "短観（12月）＜概要、要旨＞",
-        "url": "http://www.boj.or.jp/statistics/tk/tankan12a.htm"
+        "title": "Nvidia stock halves from October's record high",
+        "url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1"
       },
       {
-        "title": "Tankan shows business confidence at highest levels since 1991",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbWI4QjdidkJYTGZWNk5DZ1o1S2FoeWU3dnZZMXVTSndRWnhfQnhKRm5IMlU5ZVAyelIyTmdIMGMtelBpV0dJZkQ4MWxTRFcyeUE1Q2JQV2dGWDJoSVhXQVRkNjlBUXJvMC12N2xHdzNhdW1sRHVjRWd1MGh0c1JwYTBwNA?oc=5"
+        "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+        "url": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       }
     ],
     "chart": {
       "series": [
-        "N225"
+        "BTC"
       ],
-      "title": "Nikkei 225, last 7 days",
-      "note": "Up 1.9% on Tankan day, still 5.5% lower on the week"
+      "title": "Bitcoin, 7 days",
+      "note": "Down 11.65% on the week; needs +13.2% to get back"
     }
   },
   "reading": [
     {
-      "title": "The bond market is trying to tell us something. Risk assets may not like it",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it",
-      "source": "CoinDesk",
-      "why": "Links the 4.88% 10-year yield to crypto and equity risk."
+      "title": "Inside the artificial-intelligence money loop: 97% of chip-makers' revenue is tied to circular deals, new calculations show",
+      "url": "https://www.marketwatch.com/story/inside-the-artificial-intelligence-money-loop-97-of-chip-makers-revenue-is-tied-to-circular-deals-new-calculations-show-ec03e4b3?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "why": "Quantifies how circular AI chip demand may be"
     },
     {
-      "title": "Eight Risks for the Global Economy in 2027",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-14/eight-risks-for-the-global-economy-in-2027",
-      "source": "Bloomberg Economics",
-      "why": "A compact map of next year's macro risks."
+      "title": "円相場 小幅に値下がり 米が来年以降も利上げ続けるとの見方で",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92633",
+      "source": "NHK 経済",
+      "why": "米利上げ継続観測と円安の背景を確認"
     },
     {
-      "title": "Fed Governor Targeted by Trump to Face Fresh Scrutiny from White House",
-      "url": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
-      "source": "NYT Business",
-      "why": "Fed independence is back in play for rates and the dollar."
+      "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
+      "url": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
+      "source": "Decrypt",
+      "why": "A no-action letter opens a path for tokenized ETFs"
     }
   ],
-  "generated_at": "2026-12-14T13:40:58+00:00"
+  "generated_at": "2026-12-16T15:23:37+00:00"
 }
