@@ -1,100 +1,99 @@
 {
-  "date": "2026-12-16",
-  "headline": "Nvidia stock halves from October's record high",
-  "headline_url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1",
-  "headline_source": "FT Technology",
-  "lead": "The AI trade's bellwether has lost half its value, pulling the S&P 500 to a 7-day low, down 4.9% on the week, with VIX at 24.55.",
+  "date": "2026-12-18",
+  "headline": "日銀、政策金利を1.5%に引き上げ 37年ぶりの年3回利上げ",
+  "headline_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuNU4tRHA4S0c0Q1RYamhNZl9UZ09kd2xnSkVzVUdEMHFuZ2ItSmtmNDE1STBzTWE0dkQtQno2SkE4VU04Umo0bm80QlZjbG1Jajd5QnZ5SlFYZGFJb3pYYV9RdXNaWnJ4UWFhMA?oc=5",
+  "headline_source": "日本経済新聞",
+  "lead": "利上げ後もドル円は161円台と円高は小幅にとどまり、市場の焦点は次の利上げ時期と最終到達点に移った。",
   "chart": {
     "series": [
-      "SPX",
-      "IXIC"
+      "USDJPY"
     ],
-    "title": "S&P 500 vs Nasdaq, 7-day % change",
-    "note": "Both end at 7-day lows; S&P 500 down 4.9%",
+    "title": "ドル円：日銀利上げの前後",
+    "note": "利上げ決定後も161円台、円高は限定的",
     "mark": {
-      "t": "2026-12-09T19:00:00Z",
-      "label": "FOMC statement"
+      "t": "2026-12-18T02:53:00Z",
+      "label": "日銀利上げ"
     }
   },
   "points": [
     {
-      "title": "日経平均は続落、165円安",
-      "detail": "日経平均は165円安の5万8033円で大引け、前場の713円安からAI・半導体株が持ち直し下げ幅を縮小した。",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DV0pmeVQxemNuMnFHa0tZdWVNRGFwR3YtcGFGWV9ib19RSlJuZEk0QmJlU2dYN3Zxb0h2ZEpoM0txZzd3TEg3ZzBFRHllRDA5TndFU2hhOFJnaFlxeHBZVVp5SzV6VFdFZ1d1Mg?oc=5",
-      "source": "日本経済新聞"
+      "title": "Tech surge already fading",
+      "detail": "The Nasdaq jumped 4.16% and the S&P 500 3.21% on Thursday, but US tech stocks are set to weaken after the one-day surge.",
+      "url": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
+      "source": "FT Markets"
     },
     {
-      "title": "Bond buyers return near 5%",
-      "detail": "The US 10-year yield eased to 4.839% from a 7-day high of 5.024% as 5% yields draw investors back after six years of losses.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/after-six-years-of-bond-losses-5-yields-lure-wall-street-back",
-      "source": "Bloomberg Markets"
+      "title": "Bitcoin slides as quantum plan lands",
+      "detail": "Bitcoin fell 2.66% to $44,483, down 5.66% on the week, as developers proposed the Waystone upgrade to defend against quantum attacks.",
+      "url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
+      "source": "CoinDesk Policy"
     },
     {
-      "title": "Bitcoin slides toward $40K",
-      "detail": "BTC fell 3.46% in 24 hours to $43,892, down 11.65% on the week; CryptoQuant's CEO sees a bottom at $40K or a slide to $30K.",
-      "url": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph"
+      "title": "Block pays $964M over AML failures",
+      "detail": "Block agreed to pay $964 million to settle DOJ anti-money-laundering charges over Cash App, a reminder that compliance failures stay costly.",
+      "url": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
+      "source": "The Block"
     }
   ],
   "knowledge": {
-    "title_en": "Drawdown Math: Why a 50% Loss Needs a 100% Gain",
-    "body_en": "Percentage losses and gains are not symmetric, because a gain is measured from the smaller base left after the loss. The gain needed to recover is loss / (1 - loss): a 10% drop needs 11.1%, 20% needs 25%, 50% needs 100%, and 80% needs 400%.\n\nThe same math creates volatility drag. Up 10% then down 10% leaves you 1% lower, so a volatile asset's compound return trails its average return. This is why deep drawdowns take far longer to repair than to form, and why risk managers cap losses before they cap gains.",
-    "why_en": "A stock that has halved must double to regain its high, and Bitcoin's 11.65% weekly drop needs a 13.2% rally just to get back to where it started.",
+    "title_en": "Overnight Index Swaps: How Markets Price a Hike Before It Happens",
+    "body_en": "An overnight index swap (OIS) exchanges a fixed rate for the compounded overnight rate a central bank steers: TONA in Japan, SOFR in the US. Because little principal risk is involved, the fixed rate is close to a pure market forecast of the average policy rate over the swap's life.\n\nComparing OIS rates that end just before and just after a meeting gives the implied odds of a move. When those odds are near 100%, the decision itself is old news. Prices then react to what was not priced: the guidance on how far and how fast rates go next.",
+    "why_en": "The BOJ's hike to 1.5% moved USD/JPY only 0.39% on the day, consistent with a decision that was expected, and attention has turned to where the rate path ends.",
     "facts": [
       {
-        "label": "Recover from -50%",
-        "value": "+100%"
+        "label": "BOJ policy rate",
+        "value": "1.5%"
       },
       {
-        "label": "Recover from -20%",
-        "value": "+25%"
+        "label": "BOJ hikes in 2026",
+        "value": "3"
       },
       {
-        "label": "BTC 7d change",
-        "value": "-11.65%"
+        "label": "USD/JPY",
+        "value": "161.51"
       },
       {
-        "label": "BTC needs to recover",
-        "value": "+13.2%"
+        "label": "USD/JPY 1d change",
+        "value": "-0.39%"
       }
     ],
     "sources": [
       {
-        "title": "Nvidia stock halves from October's record high",
-        "url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1"
+        "title": "日銀利上げ、次で終わらずか 最終到達点上げや時期前倒し予想",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wOG1icUVNa2ItTHhoMnplLW9FVkZrZGtqYThoZzR2ai1vUUVRZXlEVG8yWk1XWFpVZ3dBb2FQbXNvYnExOUpGOEktQjdJU0NrVUdVRDRXaXlzU2hzUVRCWDRsWngwSGJ4UzFkdA?oc=5"
       },
       {
-        "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-        "url": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        "title": "金融市場調節方針の変更について",
+        "url": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf"
       }
     ],
     "chart": {
       "series": [
-        "BTC"
+        "USDJPY"
       ],
-      "title": "Bitcoin, 7 days",
-      "note": "Down 11.65% on the week; needs +13.2% to get back"
+      "title": "USD/JPY through the BOJ decision",
+      "note": "A hike that is priced in barely moves the currency"
     }
   },
   "reading": [
     {
-      "title": "Inside the artificial-intelligence money loop: 97% of chip-makers' revenue is tied to circular deals, new calculations show",
-      "url": "https://www.marketwatch.com/story/inside-the-artificial-intelligence-money-loop-97-of-chip-makers-revenue-is-tied-to-circular-deals-new-calculations-show-ec03e4b3?mod=mw_rss_topstories",
+      "title": "The Tug of War Between A.I. and Interest Rates",
+      "url": "https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html",
+      "source": "NYT Business",
+      "why": "Frames the two forces set to drive stocks in 2027"
+    },
+    {
+      "title": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
+      "url": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "why": "Quantifies how circular AI chip demand may be"
+      "why": "Explains what cooled the AI rally overnight"
     },
     {
-      "title": "円相場 小幅に値下がり 米が来年以降も利上げ続けるとの見方で",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92633",
-      "source": "NHK 経済",
-      "why": "米利上げ継続観測と円安の背景を確認"
-    },
-    {
-      "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
-      "url": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
+      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
+      "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
       "source": "Decrypt",
-      "why": "A no-action letter opens a path for tokenized ETFs"
+      "why": "Details what changed in Bitcoin's quantum upgrade proposal"
     }
   ],
-  "generated_at": "2026-12-16T15:23:37+00:00"
+  "generated_at": "2026-12-18T12:18:12+00:00"
 }
