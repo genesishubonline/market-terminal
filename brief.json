@@ -1,99 +1,99 @@
 {
-  "date": "2026-12-18",
-  "headline": "日銀、政策金利を1.5%に引き上げ 37年ぶりの年3回利上げ",
-  "headline_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuNU4tRHA4S0c0Q1RYamhNZl9UZ09kd2xnSkVzVUdEMHFuZ2ItSmtmNDE1STBzTWE0dkQtQno2SkE4VU04Umo0bm80QlZjbG1Jajd5QnZ5SlFYZGFJb3pYYV9RdXNaWnJ4UWFhMA?oc=5",
-  "headline_source": "日本経済新聞",
-  "lead": "利上げ後もドル円は161円台と円高は小幅にとどまり、市場の焦点は次の利上げ時期と最終到達点に移った。",
+  "date": "2026-12-19",
+  "headline": "日銀が今年3回目の利上げ、それでも円は1ドル161円台",
+  "headline_url": "https://news.web.nhk/newsweb/na/nd-20261218de94093",
+  "headline_source": "NHK 経済",
+  "lead": "利上げ後もドル円は161.78円と円安圧力が残り、市場の焦点は米金利と「2027年春」とされる次の山場に移る。",
   "chart": {
     "series": [
       "USDJPY"
     ],
     "title": "ドル円：日銀利上げの前後",
-    "note": "利上げ決定後も161円台、円高は限定的",
+    "note": "利上げ後も161円台、7日間で0.48%の円安",
     "mark": {
-      "t": "2026-12-18T02:53:00Z",
+      "t": "2026-12-18T03:40:00Z",
       "label": "日銀利上げ"
     }
   },
   "points": [
     {
-      "title": "Tech surge already fading",
-      "detail": "The Nasdaq jumped 4.16% and the S&P 500 3.21% on Thursday, but US tech stocks are set to weaken after the one-day surge.",
-      "url": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
-      "source": "FT Markets"
+      "title": "Chip truce talk extends tech rally",
+      "detail": "Nasdaq rose 1.91% to 24,885.7, a 7-day high, and VIX fell 14.67% to 17.39 as Trump said the China chip export dispute was \"straightened out\".",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19zenVkeE9YMUZDWk1oXy1VVWphQTAwYmd4Q0tJblpFUm1JellkNE9mX3FjenNsZ1haajRCUDRFbENNWXptbVpPcHVVa0hISmxlN2dGZzdZM0NpQ3JhOTNVWGI1U3NfYkZmZDVZV09INWJiOWJlUUZpWVQ4bV9KNGx0RTFGUlo5a0VRaUEzanp5YVd4UTdaRVFWSHJlTlB4REg5UE9INk1JOHZuOHJaZWFJd0o?oc=5",
+      "source": "Reuters"
     },
     {
-      "title": "Bitcoin slides as quantum plan lands",
-      "detail": "Bitcoin fell 2.66% to $44,483, down 5.66% on the week, as developers proposed the Waystone upgrade to defend against quantum attacks.",
-      "url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
-      "source": "CoinDesk Policy"
+      "title": "Crypto rebounds as quantum plan lands",
+      "detail": "BTC rose 6.13% in 24h to $47,200, with ETH up 8.65% and SOL up 9.32%, as developers published the Waystone proposal to upgrade Bitcoin's cryptography.",
+      "url": "https://bitcoinmagazine.com/news/bitcoin-developers-publish-waystone",
+      "source": "Bitcoin Magazine"
     },
     {
-      "title": "Block pays $964M over AML failures",
-      "detail": "Block agreed to pay $964 million to settle DOJ anti-money-laundering charges over Cash App, a reminder that compliance failures stay costly.",
-      "url": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
-      "source": "The Block"
+      "title": "SEC scraps the trade-through rule",
+      "detail": "The SEC rescinded Regulation NMS Rules 611 and 610(e), ending the order-protection rule that has shaped US equity order routing since 2005.",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+      "source": "SEC Press Releases"
     }
   ],
   "knowledge": {
-    "title_en": "Overnight Index Swaps: How Markets Price a Hike Before It Happens",
-    "body_en": "An overnight index swap (OIS) exchanges a fixed rate for the compounded overnight rate a central bank steers: TONA in Japan, SOFR in the US. Because little principal risk is involved, the fixed rate is close to a pure market forecast of the average policy rate over the swap's life.\n\nComparing OIS rates that end just before and just after a meeting gives the implied odds of a move. When those odds are near 100%, the decision itself is old news. Prices then react to what was not priced: the guidance on how far and how fast rates go next.",
-    "why_en": "The BOJ's hike to 1.5% moved USD/JPY only 0.39% on the day, consistent with a decision that was expected, and attention has turned to where the rate path ends.",
+    "title_en": "The Entity List: How US Export Controls Name Names",
+    "body_en": "The Entity List is a US Commerce Department register of foreign companies and institutions judged to act against US national security or foreign policy interests. It is kept by the Bureau of Industry and Security under the Export Administration Regulations.\n\nListing is not a sanction or an asset freeze. It means suppliers need a license to ship items covered by US export rules to the listed party, and applications are often reviewed with a presumption of denial. Because the rules reach foreign-made goods built with US technology, a listing can cut a firm off from advanced chips and tools worldwide.",
+    "why_en": "The US added three AI-related Japanese companies to its export-control list and blacklisted a Megaspeed unit as scrutiny of chip diversion widened.",
     "facts": [
       {
-        "label": "BOJ policy rate",
-        "value": "1.5%"
+        "label": "First published",
+        "value": "1997"
       },
       {
-        "label": "BOJ hikes in 2026",
+        "label": "Legal basis",
+        "value": "EAR Part 744"
+      },
+      {
+        "label": "Japan firms added",
         "value": "3"
       },
       {
-        "label": "USD/JPY",
-        "value": "161.51"
-      },
-      {
-        "label": "USD/JPY 1d change",
-        "value": "-0.39%"
+        "label": "Nasdaq 7d",
+        "value": "+4.6%"
       }
     ],
     "sources": [
       {
-        "title": "日銀利上げ、次で終わらずか 最終到達点上げや時期前倒し予想",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wOG1icUVNa2ItTHhoMnplLW9FVkZrZGtqYThoZzR2ai1vUUVRZXlEVG8yWk1XWFpVZ3dBb2FQbXNvYnExOUpGOEktQjdJU0NrVUdVRDRXaXlzU2hzUVRCWDRsWngwSGJ4UzFkdA?oc=5"
+        "title": "米商務省 AI関連日本企業3社などを輸出規制対象に追加",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261219de94380"
       },
       {
-        "title": "金融市場調節方針の変更について",
-        "url": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+        "title": "Trump administration blacklists Megaspeed unit",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNnhrMDg0TjVlaGVDYWVmSk9qZExOamlaZGxwcHlDbFpCYlZqcEZXSFdRY1AtMy1LR2JOdUpHX0VDY3lBX1ZJdWdNa0JTUk9wN3o5NUdheFk4Z1E5MS1HTGVFaHlDT3dCV1hDWVdPQVA0OERIWEtuZUdnUDdVTU5QS1RDOVNoZXVmQjVLN1FNR3ZKYnFLWm1BdlUwUTdOc09IZlpGa2lfZUJ4SXM?oc=5"
       }
     ],
     "chart": {
       "series": [
-        "USDJPY"
+        "IXIC"
       ],
-      "title": "USD/JPY through the BOJ decision",
-      "note": "A hike that is priced in barely moves the currency"
+      "title": "Nasdaq during a week of chip-export news",
+      "note": "Up 4.6% in 7 days despite new export curbs"
     }
   },
   "reading": [
     {
-      "title": "The Tug of War Between A.I. and Interest Rates",
-      "url": "https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html",
-      "source": "NYT Business",
-      "why": "Frames the two forces set to drive stocks in 2027"
+      "title": "利上げ継続の日銀、次の山場は「2027年春」 ゴール探る市場と温度差",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45dU9vUHpLTHNZeDlTZ2trQm9NeTIxcHp6YVpMY0xMVFlDanBFeHNDNWhQSHZxaHJOc3FIVnQ5WlM4YTVOV3lwV1RLTko3eUZZT1FyQ0dWaE5uWDFoMWF6ckhWY2hqMGg5NjRGeg?oc=5",
+      "source": "日経 経済",
+      "why": "日銀の次の一手と市場の織り込みのずれを整理"
     },
     {
-      "title": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
-      "url": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "why": "Explains what cooled the AI rally overnight"
+      "title": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
+      "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+      "source": "NYT Technology",
+      "why": "The debt risk underneath the AI rally"
     },
     {
-      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-      "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
-      "source": "Decrypt",
-      "why": "Details what changed in Bitcoin's quantum upgrade proposal"
+      "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+      "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+      "source": "The Block",
+      "why": "Tokenized shares get a regulatory path"
     }
   ],
-  "generated_at": "2026-12-18T12:18:12+00:00"
+  "generated_at": "2026-12-19T12:01:24+00:00"
 }
