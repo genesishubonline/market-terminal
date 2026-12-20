@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-19",
-  "headline": "日銀が今年3回目の利上げ、それでも円は1ドル161円台",
-  "headline_url": "https://news.web.nhk/newsweb/na/nd-20261218de94093",
-  "headline_source": "NHK 経済",
-  "lead": "利上げ後もドル円は161.78円と円安圧力が残り、市場の焦点は米金利と「2027年春」とされる次の山場に移る。",
+  "date": "2026-12-20",
+  "headline": "日銀が利上げも円安止まらず、ドル円は161円台後半",
+  "headline_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRzRaRHJTX19Wb2NJbmFEdVI4Nzl3Vnh2SEZRdnF4MVhQbFhwU3JHZHdKR1RjSTB1QjVxLTdQRTdoZ2lQUGxjRVJ4ZXFzMHBBalpUMFIzR1JzWmNrWlJiblhwcEpvRUFDT04zSmRtbWI3aEVXUFB0VXVTNUNDWDB1S0VsUDAzNWs?oc=5",
+  "headline_source": "The Japan Times",
+  "lead": "利上げは「予想通り」と受け止められ、タカ派のFRBとの差を埋められず、ドル円は週間0.48%高の161.78円と円安が続いた。",
   "chart": {
     "series": [
       "USDJPY"
     ],
-    "title": "ドル円：日銀利上げの前後",
-    "note": "利上げ後も161円台、7日間で0.48%の円安",
+    "title": "ドル円 7日間の推移",
+    "note": "利上げ後も161円台、高値162.25円に接近",
     "mark": {
       "t": "2026-12-18T03:40:00Z",
       "label": "日銀利上げ"
@@ -17,83 +17,83 @@
   },
   "points": [
     {
-      "title": "Chip truce talk extends tech rally",
-      "detail": "Nasdaq rose 1.91% to 24,885.7, a 7-day high, and VIX fell 14.67% to 17.39 as Trump said the China chip export dispute was \"straightened out\".",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19zenVkeE9YMUZDWk1oXy1VVWphQTAwYmd4Q0tJblpFUm1JellkNE9mX3FjenNsZ1haajRCUDRFbENNWXptbVpPcHVVa0hISmxlN2dGZzdZM0NpQ3JhOTNVWGI1U3NfYkZmZDVZV09INWJiOWJlUUZpWVQ4bV9KNGx0RTFGUlo5a0VRaUEzanp5YVd4UTdaRVFWSHJlTlB4REg5UE9INk1JOHZuOHJaZWFJd0o?oc=5",
-      "source": "Reuters"
+      "title": "US stocks rebound, volatility collapses",
+      "detail": "The Nasdaq gained 1.91% Friday and 4.6% on the week as the VIX fell 14.67% to 17.39, down from a 7-day high of 27.41.",
+      "url": "https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html",
+      "source": "NYT Technology"
     },
     {
-      "title": "Crypto rebounds as quantum plan lands",
-      "detail": "BTC rose 6.13% in 24h to $47,200, with ETH up 8.65% and SOL up 9.32%, as developers published the Waystone proposal to upgrade Bitcoin's cryptography.",
-      "url": "https://bitcoinmagazine.com/news/bitcoin-developers-publish-waystone",
-      "source": "Bitcoin Magazine"
+      "title": "Bitcoin fades after short squeeze",
+      "detail": "BTC briefly topped $47,000 as $313 million of shorts were wiped out, but sits at $46,444, down 2.62% on the week while ETH is up 5.11%.",
+      "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+      "source": "CoinDesk Policy"
     },
     {
-      "title": "SEC scraps the trade-through rule",
-      "detail": "The SEC rescinded Regulation NMS Rules 611 and 610(e), ending the order-protection rule that has shaped US equity order routing since 2005.",
+      "title": "SEC scraps the order protection rule",
+      "detail": "The SEC rescinded Regulation NMS Rules 611 and 610(e) on Dec. 18, removing the rule that barred trading through better-priced quotes on other venues.",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
       "source": "SEC Press Releases"
     }
   ],
   "knowledge": {
-    "title_en": "The Entity List: How US Export Controls Name Names",
-    "body_en": "The Entity List is a US Commerce Department register of foreign companies and institutions judged to act against US national security or foreign policy interests. It is kept by the Bureau of Industry and Security under the Export Administration Regulations.\n\nListing is not a sanction or an asset freeze. It means suppliers need a license to ship items covered by US export rules to the listed party, and applications are often reviewed with a presumption of denial. Because the rules reach foreign-made goods built with US technology, a listing can cut a firm off from advanced chips and tools worldwide.",
-    "why_en": "The US added three AI-related Japanese companies to its export-control list and blacklisted a Megaspeed unit as scrutiny of chip diversion widened.",
+    "title_en": "PCE vs CPI: Why the Fed Prefers a Different Inflation Gauge",
+    "body_en": "CPI and PCE both measure US consumer inflation, but differently. CPI, from the Bureau of Labor Statistics, tracks what households pay out of pocket. PCE, from the Bureau of Economic Analysis, also counts spending made on their behalf, such as employer-paid health care, and its weights shift as people substitute cheaper goods.\n\nThat gives housing a smaller weight in PCE and medical care a larger one, so PCE usually runs a few tenths below CPI. The Fed's 2% target is defined on PCE, and officials watch core PCE, which strips out food and energy, as the cleaner trend signal.",
+    "why_en": "The next PCE report lands Dec. 23 with the US 10Y yield at 4.979%, near its 7-day high, so a surprise would move rates, the dollar and the yen.",
     "facts": [
       {
-        "label": "First published",
-        "value": "1997"
+        "label": "Fed PCE target",
+        "value": "2%"
       },
       {
-        "label": "Legal basis",
-        "value": "EAR Part 744"
+        "label": "Target adopted",
+        "value": "2012"
       },
       {
-        "label": "Japan firms added",
-        "value": "3"
+        "label": "Next PCE release",
+        "value": "Dec 23"
       },
       {
-        "label": "Nasdaq 7d",
-        "value": "+4.6%"
+        "label": "US 10Y yield",
+        "value": "4.979%"
       }
     ],
     "sources": [
       {
-        "title": "米商務省 AI関連日本企業3社などを輸出規制対象に追加",
-        "url": "https://news.web.nhk/newsweb/na/nd-20261219de94380"
+        "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-19/fed-to-look-beyond-moderation-in-preferred-inflation-gauge"
       },
       {
-        "title": "Trump administration blacklists Megaspeed unit",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNnhrMDg0TjVlaGVDYWVmSk9qZExOamlaZGxwcHlDbFpCYlZqcEZXSFdRY1AtMy1LR2JOdUpHX0VDY3lBX1ZJdWdNa0JTUk9wN3o5NUdheFk4Z1E5MS1HTGVFaHlDT3dCV1hDWVdPQVA0OERIWEtuZUdnUDdVTU5QS1RDOVNoZXVmQjVLN1FNR3ZKYnFLWm1BdlUwUTdOc09IZlpGa2lfZUJ4SXM?oc=5"
+        "title": "ビットコイン、一時700万円割れ　マイクロン決算と23日PCE発表が焦点｜bitbankアナリスト寄稿",
+        "url": "https://coinpost.jp/?p=752710"
       }
     ],
     "chart": {
       "series": [
-        "IXIC"
+        "US10Y"
       ],
-      "title": "Nasdaq during a week of chip-export news",
-      "note": "Up 4.6% in 7 days despite new export curbs"
+      "title": "US 10Y yield ahead of PCE",
+      "note": "Yields near the 7-day high of 4.987% into the data"
     }
   },
   "reading": [
     {
-      "title": "利上げ継続の日銀、次の山場は「2027年春」 ゴール探る市場と温度差",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45dU9vUHpLTHNZeDlTZ2trQm9NeTIxcHp6YVpMY0xMVFlDanBFeHNDNWhQSHZxaHJOc3FIVnQ5WlM4YTVOV3lwV1RLTko3eUZZT1FyQ0dWaE5uWDFoMWF6ckhWY2hqMGg5NjRGeg?oc=5",
+      "title": "利上げ静観の高市政権、卒リフレでも残る火種 「本当に大丈夫か」",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vQko5N05COEpVQ0JfN2JkS1p0V2otWDg5OXhsVUJHV1hadHVXUTFOMEV5ZHRNS1FoYjl2cGJHSmMxeDBuZXB5bFFuZjFIdDZaYmlGbU12ZTNUQnB0WFZsXzZRZ0lmMmhEMjAzbg?oc=5",
       "source": "日経 経済",
-      "why": "日銀の次の一手と市場の織り込みのずれを整理"
+      "why": "利上げ後の政権と日銀の距離感を読む"
     },
     {
-      "title": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
-      "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
-      "source": "NYT Technology",
-      "why": "The debt risk underneath the AI rally"
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "TechCrunch AI",
+      "why": "The tension behind this week's AI stock rebound"
     },
     {
-      "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
-      "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
-      "source": "The Block",
-      "why": "Tokenized shares get a regulatory path"
+      "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+      "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+      "source": "Decrypt",
+      "why": "Security losses hit a record as exploits keep coming"
     }
   ],
-  "generated_at": "2026-12-19T12:01:24+00:00"
+  "generated_at": "2026-12-20T13:00:59+00:00"
 }
