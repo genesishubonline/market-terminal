@@ -1,99 +1,92 @@
 {
-  "date": "2026-12-20",
-  "headline": "日銀が利上げも円安止まらず、ドル円は161円台後半",
-  "headline_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRzRaRHJTX19Wb2NJbmFEdVI4Nzl3Vnh2SEZRdnF4MVhQbFhwU3JHZHdKR1RjSTB1QjVxLTdQRTdoZ2lQUGxjRVJ4ZXFzMHBBalpUMFIzR1JzWmNrWlJiblhwcEpvRUFDT04zSmRtbWI3aEVXUFB0VXVTNUNDWDB1S0VsUDAzNWs?oc=5",
-  "headline_source": "The Japan Times",
-  "lead": "利上げは「予想通り」と受け止められ、タカ派のFRBとの差を埋められず、ドル円は週間0.48%高の161.78円と円安が続いた。",
+  "date": "2026-12-24",
+  "headline": "US and China extend trade truce six months; S&P 500 at 7,378",
+  "headline_url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+  "headline_source": "MarketWatch",
+  "lead": "Relief pushed US stocks to a 7-day high and the VIX down to 15.68, but the chip-export bill keeps retaliation risk alive for Asian semiconductors.",
   "chart": {
     "series": [
-      "USDJPY"
+      "SPX",
+      "N225"
     ],
-    "title": "ドル円 7日間の推移",
-    "note": "利上げ後も161円台、高値162.25円に接近",
-    "mark": {
-      "t": "2026-12-18T03:40:00Z",
-      "label": "日銀利上げ"
-    }
+    "title": "S&P 500 vs Nikkei 225, 7 days",
+    "note": "S&P +6.0% at 7-day high; Nikkei lags at +3.4%"
   },
   "points": [
     {
-      "title": "US stocks rebound, volatility collapses",
-      "detail": "The Nasdaq gained 1.91% Friday and 4.6% on the week as the VIX fell 14.67% to 17.39, down from a 7-day high of 27.41.",
-      "url": "https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html",
-      "source": "NYT Technology"
+      "title": "日経平均、816円安で続落",
+      "detail": "米半導体輸出規制を受けた中国の報復警戒で半導体関連に売りが続き、日経平均は816円安（-1.93%）、TOPIXは0.61%安で引けた。",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aV0lELXlsWldhazBfMFVmNUZsOHFTbWEzcEUxVnVNaFg3dVJmZHg5bktUZG9kaThneWE1TWJsdmZGT3dXcUNXR1I2akFJQ09sUVVrd1NsaG16dkVVVXZNd2xaaWR0bTFIVFl2Rw?oc=5",
+      "source": "日本経済新聞"
     },
     {
-      "title": "Bitcoin fades after short squeeze",
-      "detail": "BTC briefly topped $47,000 as $313 million of shorts were wiped out, but sits at $46,444, down 2.62% on the week while ETH is up 5.11%.",
-      "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+      "title": "Sticky PCE keeps Fed hikes alive",
+      "detail": "The US 10-year yield sits at 5.03%, near its 7-day high, as PCE price pressures stay elevated and Q3 GDP growth holds at 4.3%.",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
+      "source": "Reuters"
+    },
+    {
+      "title": "Bitcoin hedges stay on into expiry",
+      "detail": "BTC fell 2.4% to $47,112 after the inflation data, with traders holding hedges down to $35,000 ahead of a $10.6 billion options expiry.",
+      "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
       "source": "CoinDesk Policy"
-    },
-    {
-      "title": "SEC scraps the order protection rule",
-      "detail": "The SEC rescinded Regulation NMS Rules 611 and 610(e) on Dec. 18, removing the rule that barred trading through better-priced quotes on other venues.",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-      "source": "SEC Press Releases"
     }
   ],
   "knowledge": {
-    "title_en": "PCE vs CPI: Why the Fed Prefers a Different Inflation Gauge",
-    "body_en": "CPI and PCE both measure US consumer inflation, but differently. CPI, from the Bureau of Labor Statistics, tracks what households pay out of pocket. PCE, from the Bureau of Economic Analysis, also counts spending made on their behalf, such as employer-paid health care, and its weights shift as people substitute cheaper goods.\n\nThat gives housing a smaller weight in PCE and medical care a larger one, so PCE usually runs a few tenths below CPI. The Fed's 2% target is defined on PCE, and officials watch core PCE, which strips out food and energy, as the cleaner trend signal.",
-    "why_en": "The next PCE report lands Dec. 23 with the US 10Y yield at 4.979%, near its 7-day high, so a surprise would move rates, the dollar and the yen.",
+    "title_en": "The Santa Claus Rally: A Seven-Day Window, Not a Month",
+    "body_en": "The Santa Claus rally is a specific seasonal window, not a general December rise: the last five trading days of the year plus the first two of the new one. Yale Hirsch defined it in the 1972 Stock Trader's Almanac; the S&P 500 has averaged about a 1.3% gain over it, rising in roughly three years out of four.\n\nThe usual explanations are thin holiday volume, the end of tax-loss selling, and year-end fund inflows. The signal is more interesting when it fails: Hirsch's line was that if Santa should fail to call, bears may come to Broad and Wall.",
+    "why_en": "The 2026 window opens with today's US session, with the S&P 500 already up 5.97% in a week and the 10-year yield above 5%.",
     "facts": [
       {
-        "label": "Fed PCE target",
-        "value": "2%"
+        "label": "Window length",
+        "value": "7 sessions"
       },
       {
-        "label": "Target adopted",
-        "value": "2012"
+        "label": "First defined",
+        "value": "1972"
       },
       {
-        "label": "Next PCE release",
-        "value": "Dec 23"
+        "label": "Avg S&P 500 gain",
+        "value": "~1.3%"
       },
       {
-        "label": "US 10Y yield",
-        "value": "4.979%"
+        "label": "S&P 500 7d change",
+        "value": "+5.97%"
       }
     ],
     "sources": [
       {
-        "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-19/fed-to-look-beyond-moderation-in-preferred-inflation-gauge"
-      },
-      {
-        "title": "ビットコイン、一時700万円割れ　マイクロン決算と23日PCE発表が焦点｜bitbankアナリスト寄稿",
-        "url": "https://coinpost.jp/?p=752710"
+        "title": "日経平均、11年ぶりの6月高値 年末もAI売りでアノマリー不発",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DSWs4bHRkQWdYZ25iSHpOd2tOSW5HcG1rak93ZUZsa0dnSVZKX1VSVEZGYzhRWnZ4YjkyM1VfMUMtcVI2eHVnamFKR29sbFc2YTZaa0xVamNKeHl6UXFLekNNUW00d21wX3UzUg?oc=5"
       }
     ],
     "chart": {
       "series": [
-        "US10Y"
+        "SPX"
       ],
-      "title": "US 10Y yield ahead of PCE",
-      "note": "Yields near the 7-day high of 4.987% into the data"
+      "title": "S&P 500 heading into the window",
+      "note": "Up 5.97% in 7 days before the window even opens"
     }
   },
   "reading": [
     {
-      "title": "利上げ静観の高市政権、卒リフレでも残る火種 「本当に大丈夫か」",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vQko5N05COEpVQ0JfN2JkS1p0V2otWDg5OXhsVUJHV1hadHVXUTFOMEV5ZHRNS1FoYjl2cGJHSmMxeDBuZXB5bFFuZjFIdDZaYmlGbU12ZTNUQnB0WFZsXzZRZ0lmMmhEMjAzbg?oc=5",
-      "source": "日経 経済",
-      "why": "利上げ後の政権と日銀の距離感を読む"
+      "title": "Why new US chip controls will be all but impossible to enforce",
+      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "why": "Tests whether the bill behind this week's chip selloff has teeth."
     },
     {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "source": "TechCrunch AI",
-      "why": "The tension behind this week's AI stock rebound"
+      "title": "Foreign buying of Japan stocks hits 13-year high as focus shifts from AI",
+      "url": "https://asia.nikkei.com/business/markets/equities/foreign-buying-of-japan-stocks-hits-13-year-high-as-focus-shifts-from-ai",
+      "source": "Nikkei Asia",
+      "why": "Who is buying Tokyo while semiconductor names sell off."
     },
     {
-      "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
-      "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
-      "source": "Decrypt",
-      "why": "Security losses hit a record as exploits keep coming"
+      "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
+      "url": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+      "source": "The Block",
+      "why": "Political risk to the 2027 US crypto rulemaking agenda."
     }
   ],
-  "generated_at": "2026-12-20T13:00:59+00:00"
+  "generated_at": "2026-12-24T00:56:10+00:00"
 }
