@@ -1,92 +1,96 @@
 {
-  "date": "2026-12-24",
-  "headline": "US and China extend trade truce six months; S&P 500 at 7,378",
-  "headline_url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-  "headline_source": "MarketWatch",
-  "lead": "Relief pushed US stocks to a 7-day high and the VIX down to 15.68, but the chip-export bill keeps retaliation risk alive for Asian semiconductors.",
+  "date": "2026-12-25",
+  "headline": "S&P 500 posts second weekly gain as US-China truce extends",
+  "headline_url": "https://www.bloomberg.com/news/articles/2026-12-24/s-p-500-eyes-back-to-back-weekly-gains-after-china-truce-extends",
+  "headline_source": "Bloomberg Technology",
+  "lead": "Trade relief lifted the S&P 500 to 7,432.9, up 7.43% in seven days, and cut the VIX to 14.82 even with the 10-year yield above 5%.",
   "chart": {
     "series": [
-      "SPX",
-      "N225"
+      "SPX"
     ],
-    "title": "S&P 500 vs Nikkei 225, 7 days",
-    "note": "S&P +6.0% at 7-day high; Nikkei lags at +3.4%"
+    "title": "S&P 500, last 7 days",
+    "note": "Up 7.43% in 7 days, closing near the 7,434.8 high"
   },
   "points": [
     {
-      "title": "日経平均、816円安で続落",
-      "detail": "米半導体輸出規制を受けた中国の報復警戒で半導体関連に売りが続き、日経平均は816円安（-1.93%）、TOPIXは0.61%安で引けた。",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aV0lELXlsWldhazBfMFVmNUZsOHFTbWEzcEUxVnVNaFg3dVJmZHg5bktUZG9kaThneWE1TWJsdmZGT3dXcUNXR1I2akFJQ09sUVVrd1NsaG16dkVVVXZNd2xaaWR0bTFIVFl2Rw?oc=5",
-      "source": "日本経済新聞"
+      "title": "来年度予算案は151.7兆円規模",
+      "detail": "政府はきょう一般会計151.7兆円程度の来年度予算案を閣議決定する見通しで、日経平均60,722円・ドル円161.95円の中、財政規模が焦点となる。",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
+      "source": "NHK 政治"
     },
     {
-      "title": "Sticky PCE keeps Fed hikes alive",
-      "detail": "The US 10-year yield sits at 5.03%, near its 7-day high, as PCE price pressures stay elevated and Q3 GDP growth holds at 4.3%.",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
-      "source": "Reuters"
-    },
-    {
-      "title": "Bitcoin hedges stay on into expiry",
-      "detail": "BTC fell 2.4% to $47,112 after the inflation data, with traders holding hedges down to $35,000 ahead of a $10.6 billion options expiry.",
-      "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
+      "title": "Bitcoin stalls below $50,000",
+      "detail": "BTC rose 3.18% in 24 hours to $48,684 but failed to clear $50,000, leaving it in a tight range after its drop from $60,000.",
+      "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
       "source": "CoinDesk Policy"
+    },
+    {
+      "title": "Chip export bill tests the truce",
+      "detail": "Trump said he plans to sign the AI chip export control bill, a possible strain on the China truce behind the Nasdaq's 8.29% seven-day gain.",
+      "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
+      "source": "NYT Politics"
     }
   ],
   "knowledge": {
-    "title_en": "The Santa Claus Rally: A Seven-Day Window, Not a Month",
-    "body_en": "The Santa Claus rally is a specific seasonal window, not a general December rise: the last five trading days of the year plus the first two of the new one. Yale Hirsch defined it in the 1972 Stock Trader's Almanac; the S&P 500 has averaged about a 1.3% gain over it, rising in roughly three years out of four.\n\nThe usual explanations are thin holiday volume, the end of tax-loss selling, and year-end fund inflows. The signal is more interesting when it fails: Hirsch's line was that if Santa should fail to call, bears may come to Broad and Wall.",
-    "why_en": "The 2026 window opens with today's US session, with the S&P 500 already up 5.97% in a week and the 10-year yield above 5%.",
+    "title_en": "Buybacks vs Dividends: Two Ways to Return Cash",
+    "body_en": "A dividend pays cash to every shareholder. A buyback uses the same cash to retire shares, so each remaining share owns a larger slice of the company. Earnings per share rise even if total profit is flat, and holders are taxed only when they sell.\n\nDividends are sticky: cutting one is read as distress, so boards raise them cautiously. Buybacks are flexible and can be paused quietly, which makes them the outlet for surplus cash. To compare markets, add dividend yield and net buyback yield to get total shareholder yield.",
+    "why_en": "US buybacks hit a record $1.2tn this year and Japanese buybacks have now overtaken dividends, a steady bid under both markets as indices sit near seven-day highs.",
     "facts": [
       {
-        "label": "Window length",
-        "value": "7 sessions"
+        "label": "US buybacks 2026",
+        "value": "$1.2tn"
       },
       {
-        "label": "First defined",
-        "value": "1972"
+        "label": "US buyback tax",
+        "value": "1%"
       },
       {
-        "label": "Avg S&P 500 gain",
-        "value": "~1.3%"
+        "label": "S&P 500 7d",
+        "value": "+7.43%"
       },
       {
-        "label": "S&P 500 7d change",
-        "value": "+5.97%"
+        "label": "Nikkei 225 7d",
+        "value": "+5.88%"
       }
     ],
     "sources": [
       {
-        "title": "日経平均、11年ぶりの6月高値 年末もAI売りでアノマリー不発",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DSWs4bHRkQWdYZ25iSHpOd2tOSW5HcG1rak93ZUZsa0dnSVZKX1VSVEZGYzhRWnZ4YjkyM1VfMUMtcVI2eHVnamFKR29sbFc2YTZaa0xVamNKeHl6UXFLekNNUW00d21wX3UzUg?oc=5"
+        "title": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
+        "url": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5"
+      },
+      {
+        "title": "Japan stock buybacks surpass dividends as Toyota leads surge",
+        "url": "https://asia.nikkei.com/business/markets/equities/japan-stock-buybacks-surpass-dividends-as-toyota-leads-surge"
       }
     ],
     "chart": {
       "series": [
+        "N225",
         "SPX"
       ],
-      "title": "S&P 500 heading into the window",
-      "note": "Up 5.97% in 7 days before the window even opens"
+      "title": "Nikkei 225 vs S&P 500, 7 days",
+      "note": "Both up more than 5% in a week"
     }
   },
   "reading": [
     {
-      "title": "Why new US chip controls will be all but impossible to enforce",
-      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "why": "Tests whether the bill behind this week's chip selloff has teeth."
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+      "source": "Ars Technica AI",
+      "why": "The main risk to the truce behind this week's rally"
     },
     {
-      "title": "Foreign buying of Japan stocks hits 13-year high as focus shifts from AI",
-      "url": "https://asia.nikkei.com/business/markets/equities/foreign-buying-of-japan-stocks-hits-13-year-high-as-focus-shifts-from-ai",
-      "source": "Nikkei Asia",
-      "why": "Who is buying Tokyo while semiconductor names sell off."
+      "title": "Yen watchers split on prospect for currency rebound in 2027",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY05CVzdObHNiNUVuOXNGZlFlZGViYWFnR1pZT0VHbFEwNXg1bTg3dHRpTUc2TUxRTVFvWXdZV0dxTjZwQk84MGk5R09ZNDZIUm82a09WdzZPeHAwcnJKUzkzbWJJZkRJY1dFV2M4TG1nNzZNS0kydWVFemdiaTBrSkxVWG1lbXJldVZpLVVYaU04V2Rv?oc=5",
+      "source": "The Japan Times",
+      "why": "Both sides of the 2027 yen debate at 162"
     },
     {
-      "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
-      "url": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+      "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+      "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
       "source": "The Block",
-      "why": "Political risk to the 2027 US crypto rulemaking agenda."
+      "why": "Where altcoin ETF money went in 2026"
     }
   ],
-  "generated_at": "2026-12-24T00:56:10+00:00"
+  "generated_at": "2026-12-24T22:54:41+00:00"
 }
